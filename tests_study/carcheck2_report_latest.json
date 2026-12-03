@@ -1,0 +1,705 @@
+{
+ "app": "CarCheck2",
+ "version": "2.1",
+ "device": "AOSP on zh_dragon \/ SDK 25",
+ "vehicle_state_at_save": "السرعة 0 كم\/س  |  الغيار P  |  الطاقة ON  |  اليد ✓  |  فرامل ✗",
+ "items": [
+  {
+   "id": "ENV.perm",
+   "group": "البيئة",
+   "title": "الصلاحيات الفعلية (تعديل الإعدادات، النافذة العائمة، التخزين، الموقع)",
+   "status": "VERIFIED",
+   "note": "كل الصلاحيات ممنوحة",
+   "evidence": [
+    "canWrite=true overlay=true WRITE_EXTERNAL_STORAGE=Y ACCESS_FINE_LOCATION=Y BLUETOOTH=Y WRITE_SETTINGS=Y SYSTEM_ALERT_WINDOW=Y MODIFY_AUDIO_SETTINGS=Y",
+    "canWrite=true overlay=true WRITE_EXTERNAL_STORAGE=Y ACCESS_FINE_LOCATION=Y BLUETOOTH=Y WRITE_SETTINGS=Y SYSTEM_ALERT_WINDOW=Y MODIFY_AUDIO_SETTINGS=Y",
+    "canWrite=true overlay=true WRITE_EXTERNAL_STORAGE=Y ACCESS_FINE_LOCATION=Y BLUETOOTH=Y WRITE_SETTINGS=Y SYSTEM_ALERT_WINDOW=Y MODIFY_AUDIO_SETTINGS=Y"
+   ]
+  },
+  {
+   "id": "ENV.inv",
+   "group": "البيئة",
+   "title": "الحزم والمكوّنات المصدَّرة الفعلية على هذه الشاشة",
+   "status": "VERIFIED",
+   "note": "23 حزمة؛ 68 action مختلفة (انظر السجل لقائمة كل مكوّن)",
+   "evidence": [
+    "factory\/related packages found: 23; distinct actions: 68",
+    "MEDIA_BUTTON receivers: com.estrongs.android.pop\/com.estrongs.android.pop.app.AudioPlayerService$MediaButtonReceiver",
+    "factory\/related packages found: 23; distinct actions: 68",
+    "MEDIA_BUTTON receivers: com.estrongs.android.pop\/com.estrongs.android.pop.app.AudioPlayerService$MediaButtonReceiver",
+    "factory\/related packages found: 23; distinct actions: 68",
+    "MEDIA_BUTTON receivers: com.estrongs.android.pop\/com.estrongs.android.pop.app.AudioPlayerService$MediaButtonReceiver"
+   ]
+  },
+  {
+   "id": "ENV.input",
+   "group": "البيئة",
+   "title": "أجهزة الإدخال المعرّفة (أزرار المقود\/اللوحة)",
+   "status": "VERIFIED",
+   "note": "1 جهاز إدخال",
+   "evidence": [
+    "input devices: [Goodix Capacitive TouchScreen -> event0]",
+    "input devices: [Goodix Capacitive TouchScreen -> event0]",
+    "input devices: [Goodix Capacitive TouchScreen -> event0]"
+   ]
+  },
+  {
+   "id": "ENV.logcat",
+   "group": "البيئة",
+   "title": "هل تُقرأ سجلات التطبيقات الأصلية (BtMusic\/Logic\/GOC)؟",
+   "status": "VERIFIED",
+   "note": "سجلات التطبيقات الأخرى مقروءة",
+   "evidence": [
+    "logcat lines visible (last 300): 21",
+    "logcat lines visible (last 300): 23",
+    "logcat lines visible (last 300): 23"
+   ]
+  },
+  {
+   "id": "ENV.home",
+   "group": "البيئة",
+   "title": "صلاحية كون التطبيق HOME والمعالج الحالي",
+   "status": "VERIFIED",
+   "note": "المرشحون: 3",
+   "evidence": [
+    "HOME candidates: com.zhonghong.launcher com.wicardtech.wicardcl com.android.settings ; default=android",
+    "HOME candidates: com.zhonghong.launcher com.wicardtech.wicardcl com.android.settings ; default=android",
+    "HOME candidates: com.zhonghong.launcher com.wicardtech.wicardcl com.android.settings ; default=android"
+   ]
+  },
+  {
+   "id": "SVC.can",
+   "group": "الخدمات",
+   "title": "CAN: الربط والقراءة والإشعارات",
+   "status": "VERIFIED",
+   "note": "159 إشارة مفكوكة",
+   "evidence": [
+    "decoded signals = 159 ; السرعة 0 كم\/س  |  الغيار P  |  الطاقة ON  |  اليد ✓  |  فرامل ✗",
+    "odometer raw32 = 35159424 m -> 35159 km",
+    "decoded signals = 159 ; السرعة 0 كم\/س  |  الغيار P  |  الطاقة ON  |  اليد ✓  |  فرامل ✗",
+    "odometer raw32 = 35159424 m -> 35159 km",
+    "decoded signals = 159 ; السرعة 0 كم\/س  |  الغيار P  |  الطاقة ON  |  اليد ✓  |  فرامل ✗",
+    "odometer raw32 = 35159424 m -> 35159 km"
+   ]
+  },
+  {
+   "id": "SVC.rebind",
+   "group": "الخدمات",
+   "title": "CAN: إعادة الربط بعد الفصل (متانة اللانشر)",
+   "status": "VERIFIED",
+   "note": "أُعيد الربط وعادت البيانات",
+   "evidence": [
+    "after rebind: connected=true signals=159 canAlive=true",
+    "after rebind: connected=true signals=159 canAlive=true",
+    "after rebind: connected=true signals=159 canAlive=true"
+   ]
+  },
+  {
+   "id": "SVC.logic",
+   "group": "الخدمات",
+   "title": "Logic: القراءة وتسجيل نطاقي الأحداث 1 و2",
+   "status": "VERIFIED",
+   "note": "قراءة 10\/10، تسجيل النطاقين 1+2 mask=6",
+   "evidence": [
+    "getters ok 10\/10; domains registered mask=6",
+    "getters ok 10\/10; domains registered mask=6",
+    "getters ok 10\/10; domains registered mask=6"
+   ]
+  },
+  {
+   "id": "SVC.mcu",
+   "group": "الخدمات",
+   "title": "MCU: القراءة الشاملة والمفتاحية",
+   "status": "VERIFIED",
+   "note": "قراءة النطاقات 1-3: 3\/3",
+   "evidence": [
+    "domain 1 keys: class=s:radio result=s:{\"HAVESIG\":false,\"… status=s:off",
+    "domain 2 keys: class=s:setup result=s:{\"AM_LIMITER\":10,\"… status=s:ok",
+    "domain 3 keys: class=s:system result=s:{\"ACC_STATE\":true,… status=s:ok",
+    "domain 1 keys: class=s:radio result=s:{\"HAVESIG\":false,\"… status=s:off",
+    "domain 2 keys: class=s:setup result=s:{\"AM_LIMITER\":10,\"… status=s:ok",
+    "domain 3 keys: class=s:system result=s:{\"ACC_STATE\":true,… status=s:ok",
+    "domain 1 keys: class=s:radio result=s:{\"HAVESIG\":false,\"… status=s:off",
+    "domain 2 keys: class=s:setup result=s:{\"AM_LIMITER\":10,\"… status=s:ok",
+    "domain 3 keys: class=s:system result=s:{\"ACC_STATE\":true,… status=s:ok"
+   ]
+  },
+  {
+   "id": "SVC.state",
+   "group": "الخدمات",
+   "title": "وسيط الحالة SystemStateService",
+   "status": "VERIFIED",
+   "note": "net=0 bt=1 call=0",
+   "evidence": [
+    "network=0 btConnected=1 inCall=0",
+    "network=0 btConnected=1 inCall=0",
+    "network=0 btConnected=1 inCall=0"
+   ]
+  },
+  {
+   "id": "SVC.state2",
+   "group": "الخدمات",
+   "title": "SystemStateService2: قراءة getters العامة (قراءة فقط)",
+   "status": "VERIFIED",
+   "note": "5 مفتاح يعيد قيمة غير افتراضية",
+   "evidence": [
+    "state2 (cat,type)=bool\/int: 1001=1\/0 1002=0\/0 1003=1\/0 1004=0\/12 1005=0\/0 1006=0\/0 1007=1\/0 1009=0\/0 1010=0\/0 1012=0\/0 2001=1\/0 2002=0\/0 2003=0\/0 2004=0\/0 2005=0\/0 3001=0\/0 errors=0",
+    "state2 (cat,type)=bool\/int: 1001=1\/0 1002=0\/0 1003=1\/0 1004=0\/12 1005=0\/0 1006=0\/0 1007=1\/0 1009=0\/0 1010=0\/0 1012=0\/0 2001=1\/0 2002=0\/0 2003=0\/0 2004=0\/0 2005=0\/0 3001=0\/0 errors=0",
+    "state2 (cat,type)=bool\/int: 1001=1\/0 1002=0\/0 1003=1\/0 1004=0\/7 1005=0\/0 1006=0\/0 1007=1\/0 1009=0\/0 1010=0\/0 1012=0\/0 2001=1\/0 2002=0\/0 2003=0\/0 2004=0\/0 2005=0\/0 3001=0\/0 errors=0"
+   ]
+  },
+  {
+   "id": "SVC.usb",
+   "group": "الخدمات",
+   "title": "خدمة موسيقى USB: ربط وقراءة",
+   "status": "VERIFIED",
+   "note": "ربط وقراءة ومستمع",
+   "evidence": [
+    "isPlaying=0 titleLen=-1 hash=- artistLen=-1 albumLen=-1",
+    "isPlaying=0 titleLen=-1 hash=- artistLen=-1 albumLen=-1",
+    "isPlaying=0 titleLen=62 hash=17b32d artistLen=8 albumLen=0"
+   ]
+  },
+  {
+   "id": "SVC.video",
+   "group": "الخدمات",
+   "title": "خدمة الفيديو (متوقع onBind=null)",
+   "status": "NOT_AVAILABLE",
+   "note": "لا Binder (كما هو متوقع: onBind=null) — استخدم نشاط الفيديو الأصلي",
+   "evidence": []
+  },
+  {
+   "id": "SVC.btsvc",
+   "group": "الخدمات",
+   "title": "ظهور zhbt_service في أي وقت (اتصال\/مكالمة\/شاشة البلوتوث)",
+   "status": "NOT_AVAILABLE",
+   "note": "لم تظهر zhbt_service طوال الجلسة (42 دقيقة، بما فيها حالات الاتصال\/المكالمة إن أُجريت)",
+   "evidence": []
+  },
+  {
+   "id": "W.vol",
+   "group": "كتابة قابلة للتراجع",
+   "title": "MCU: تغيير الصوت SYS_VOL ثم استرجاعه",
+   "status": "NOT_AVAILABLE",
+   "note": "ناجح 0 · فاشل 0 · غير موجود 1",
+   "evidence": [
+    "SYS_VOL: غير موجود في JSON هذه الوحدة",
+    "SYS_VOL: غير موجود في JSON هذه الوحدة",
+    "SYS_VOL: غير موجود في JSON هذه الوحدة"
+   ]
+  },
+  {
+   "id": "W.mute",
+   "group": "كتابة قابلة للتراجع",
+   "title": "MCU: الكتم SYS_MUTE (نوع القيمة int أم boolean)",
+   "status": "NOT_AVAILABLE",
+   "note": "ناجح 0 · فاشل 0 · غير موجود 1",
+   "evidence": [
+    "SYS_MUTE: غير موجود في JSON هذه الوحدة",
+    "SYS_MUTE: غير موجود في JSON هذه الوحدة",
+    "SYS_MUTE: غير موجود في JSON هذه الوحدة"
+   ]
+  },
+  {
+   "id": "W.loud",
+   "group": "كتابة قابلة للتراجع",
+   "title": "MCU: LOUDNESS (SYS_LOUD)",
+   "status": "NOT_AVAILABLE",
+   "note": "ناجح 0 · فاشل 0 · غير موجود 1",
+   "evidence": [
+    "SYS_LOUD: غير موجود في JSON هذه الوحدة",
+    "SYS_LOUD: غير موجود في JSON هذه الوحدة",
+    "SYS_LOUD: غير موجود في JSON هذه الوحدة"
+   ]
+  },
+  {
+   "id": "W.beep",
+   "group": "كتابة قابلة للتراجع",
+   "title": "MCU: صفارة اللمس SYS_BEEP\/SYS_BEEPVOL",
+   "status": "NOT_AVAILABLE",
+   "note": "ناجح 0 · فاشل 0 · غير موجود 2",
+   "evidence": [
+    "SYS_BEEP: غير موجود في JSON هذه الوحدة",
+    "SYS_BEEPVOL: غير موجود في JSON هذه الوحدة",
+    "SYS_BEEP: غير موجود في JSON هذه الوحدة",
+    "SYS_BEEPVOL: غير موجود في JSON هذه الوحدة",
+    "SYS_BEEP: غير موجود في JSON هذه الوحدة",
+    "SYS_BEEPVOL: غير موجود في JSON هذه الوحدة"
+   ]
+  },
+  {
+   "id": "W.tone",
+   "group": "كتابة قابلة للتراجع",
+   "title": "MCU: bass \/ SYS_MID \/ treb",
+   "status": "NOT_AVAILABLE",
+   "note": "ناجح 0 · فاشل 0 · غير موجود 3",
+   "evidence": [
+    "bass: غير موجود في JSON هذه الوحدة",
+    "SYS_MID: غير موجود في JSON هذه الوحدة",
+    "treb: غير موجود في JSON هذه الوحدة",
+    "bass: غير موجود في JSON هذه الوحدة",
+    "SYS_MID: غير موجود في JSON هذه الوحدة",
+    "treb: غير موجود في JSON هذه الوحدة",
+    "bass: غير موجود في JSON هذه الوحدة",
+    "SYS_MID: غير موجود في JSON هذه الوحدة",
+    "treb: غير موجود في JSON هذه الوحدة"
+   ]
+  },
+  {
+   "id": "W.sound",
+   "group": "كتابة قابلة للتراجع",
+   "title": "MCU: audiobal \/ audiofade",
+   "status": "NOT_AVAILABLE",
+   "note": "ناجح 0 · فاشل 0 · غير موجود 2",
+   "evidence": [
+    "audiobal: غير موجود في JSON هذه الوحدة",
+    "audiofade: غير موجود في JSON هذه الوحدة",
+    "audiobal: غير موجود في JSON هذه الوحدة",
+    "audiofade: غير موجود في JSON هذه الوحدة",
+    "audiobal: غير موجود في JSON هذه الوحدة",
+    "audiofade: غير موجود في JSON هذه الوحدة"
+   ]
+  },
+  {
+   "id": "W.vols",
+   "group": "كتابة قابلة للتراجع",
+   "title": "MCU: SYS_GPSVOL \/ SYS_TTSVOL \/ SYS_BTVOL",
+   "status": "NOT_AVAILABLE",
+   "note": "ناجح 0 · فاشل 0 · غير موجود 3",
+   "evidence": [
+    "SYS_GPSVOL: غير موجود في JSON هذه الوحدة",
+    "SYS_TTSVOL: غير موجود في JSON هذه الوحدة",
+    "SYS_BTVOL: غير موجود في JSON هذه الوحدة",
+    "SYS_GPSVOL: غير موجود في JSON هذه الوحدة",
+    "SYS_TTSVOL: غير موجود في JSON هذه الوحدة",
+    "SYS_BTVOL: غير موجود في JSON هذه الوحدة",
+    "SYS_GPSVOL: غير موجود في JSON هذه الوحدة",
+    "SYS_TTSVOL: غير موجود في JSON هذه الوحدة",
+    "SYS_BTVOL: غير موجود في JSON هذه الوحدة"
+   ]
+  },
+  {
+   "id": "W.bright",
+   "group": "كتابة قابلة للتراجع",
+   "title": "Settings.System screen_brightness (المسار الأصلي)",
+   "status": "VERIFIED",
+   "note": "الكتابة والاسترجاع ناجحان",
+   "evidence": [
+    "screen_brightness: أصل=230 كتابة-نفس=true\/230 كتابة-جديد(190)=true\/190 بعد الاسترجاع=230",
+    "screen_brightness: أصل=230 كتابة-نفس=true\/230 كتابة-جديد(190)=true\/190 بعد الاسترجاع=230",
+    "screen_brightness: أصل=230 كتابة-نفس=true\/230 كتابة-جديد(190)=true\/190 بعد الاسترجاع=230"
+   ]
+  },
+  {
+   "id": "W.navimix",
+   "group": "كتابة قابلة للتراجع",
+   "title": "Settings.System navi_mix_value (خفض الموسيقى تحت صوت الملاحة)",
+   "status": "NOT_AVAILABLE",
+   "note": "navi_mix_value غير موجود",
+   "evidence": []
+  },
+  {
+   "id": "W.src",
+   "group": "كتابة قابلة للتراجع",
+   "title": "Logic: setSourceId \/ releaseSourceId (الاستحواذ على مصدر الصوت)",
+   "status": "VERIFIED",
+   "note": "Logic قبل setSourceId من تطبيق عادي",
+   "evidence": [
+    "قبل: source=3 third=4096 focus=1",
+    "بعد setSourceId(15): source=15 third=4096 hasFocus15=true",
+    "بعد releaseSourceId(15): source=3 (عاد كما كان)",
+    "قبل: source=4099 third=4096 focus=1",
+    "بعد setSourceId(15): source=15 third=4096 hasFocus15=true",
+    "بعد releaseSourceId(15): source=4099 (عاد كما كان)"
+   ]
+  },
+  {
+   "id": "V.gear",
+   "group": "إشارات السيارة",
+   "title": "ناقل الحركة: P \/ R \/ N \/ D بخطوات معنونة",
+   "status": "VERIFIED",
+   "note": "4\/4 قيمة ثُبّتت بخطوة معنونة (R=10 N=11 D=12 P=9)",
+   "evidence": [
+    "R — الخلفي: القيمة 10 (R) ✓",
+    "N — الحياد: القيمة 11 (N) ✓",
+    "D — القيادة: القيمة 12 (D) ✓",
+    "P — الوقوف: القيمة 9 (P) ✓"
+   ]
+  },
+  {
+   "id": "V.manual",
+   "group": "إشارات السيارة",
+   "title": "التعشيق اليدوي (سبورت +\/-) وقيمه",
+   "status": "VERIFIED",
+   "note": "M=13، رُصدت 2 تغيّرات من أصل 4 ضغطات (انظر الدليل)",
+   "evidence": [
+    "دخول M: القيمة 13",
+    "+ #1: 13>2  (M → M2)",
+    "- #1: 2>1  (M2 → M1)"
+   ]
+  },
+  {
+   "id": "V.bonnet",
+   "group": "إشارات السيارة",
+   "title": "حساس غطاء المحرك (لم يُختبر سابقاً)",
+   "status": "NOT_AVAILABLE",
+   "note": "لم يتغيّر أبداً — الحساس غير موصول",
+   "evidence": []
+  },
+  {
+   "id": "V.trunk",
+   "group": "إشارات السيارة",
+   "title": "حساس الصندوق وقطبيته",
+   "status": "VERIFIED",
+   "note": "الحساس يعمل؛ الأولى (فتح): افتح الصندوق: Trunk_Lid_Switch_Status 1>0",
+   "evidence": [
+    "افتح الصندوق: Trunk_Lid_Switch_Status 1>0",
+    "أغلق الصندوق: Trunk_Lid_Switch_Status 0>1"
+   ]
+  },
+  {
+   "id": "V.lock",
+   "group": "إشارات السيارة",
+   "title": "حالة القفل المركزي الثابتة (وليس النبضة)",
+   "status": "VERIFIED",
+   "note": "توجد إشارة ثابتة تتغيّر مع القفل والفتح (انظر الدليل)",
+   "evidence": [
+    "قفل: نبضات=[Door_Lock_Output__Status(0>1), Door_Lock_Output__Status(1>0), FLH_Actuator_Switch_Status(1>0), Master_Lock_Switch_Status(0>1), Master_Lock_Switch_Status(1>0)] | تغيّر ثابت بعد 5 ث=[FLH_Actuator_Switch_Status 1→0]",
+    "فتح: نبضات=[Door_Lock_Output__Status(0>2), Door_Lock_Output__Status(2>0), FLH_Actuator_Switch_Status(0>1), Master_Lock_Switch_Status(0>1), Master_Lock_Switch_Status(1>0)] | تغيّر ثابت بعد 5 ث=[FLH_Actuator_Switch_Status 0→1]"
+   ]
+  },
+  {
+   "id": "V.engine",
+   "group": "إشارات السيارة",
+   "title": "إشارة «المحرك شغّال» (لم تُحدَّد سابقاً)",
+   "status": "VERIFIED",
+   "note": "5 إشارة تفصل بين «ON بلا محرك» و«المحرك شغّال» — اختر منها غير الثابتة بحالة الطاقة (راجع الدليل)",
+   "evidence": [
+    "can.Anti_theft_status_indication: مطفأ=[1]  شغّال=[0]",
+    "can.Daylight_Status: مطفأ=[0]  شغّال=[1]",
+    "can.Shifter_Lever_Signals: مطفأ=[12]  شغّال=[9]",
+    "can.Start_Stop_Green_LED_Output_Status: مطفأ=[0]  شغّال=[1]",
+    "can.Transmission_EOL_Status: مطفأ=[51]  شغّال=[39]"
+   ]
+  },
+  {
+   "id": "V.odo",
+   "group": "إشارات السيارة",
+   "title": "العداد الكلي مقابل عدّاد السيارة",
+   "status": "VERIFIED",
+   "note": "يطابق عدّاد السيارة: العداد الكلي المحسوب من CAN: 35159 كم (35159424 م)",
+   "evidence": []
+  },
+  {
+   "id": "V.tpms",
+   "group": "إشارات السيارة",
+   "title": "قراءات الإطارات مقابل شاشة TPMS الأصلية",
+   "status": "VERIFIED",
+   "note": "تطابق الشاشة الأصلية: FL: بانتظار الحساسات (cfg=1 loc=1 err=0 تغيّر=false)",
+   "evidence": [
+    "لا عجلة جاهزة بعد — تحتاج القيادة قليلاً"
+   ]
+  },
+  {
+   "id": "V.sleep",
+   "group": "إشارات السيارة",
+   "title": "بقاء التطبيق بعد إطفاء طويل (ACC off)",
+   "status": "UNRESOLVED",
+   "note": "لا فترة إطفاء طويلة مسجّلة بعد: أطفئ السيارة 10+ دقائق ثم شغّلها وافتح التطبيق",
+   "evidence": []
+  },
+  {
+   "id": "V.drive",
+   "group": "إشارات السيارة",
+   "title": "تسجيل سلبي أثناء القيادة (غيار يدوي، أزرار)",
+   "status": "NOT_RUN",
+   "note": "",
+   "evidence": []
+  },
+  {
+   "id": "M.usb.cmd",
+   "group": "الوسائط",
+   "title": "موسيقى USB: play\/pause\/next\/prev فعلياً",
+   "status": "VERIFIED",
+   "note": "6\/6 أوامر انعكست فعلياً على الحالة",
+   "evidence": [
+    "pause → isPlaying==0 : true",
+    "play → isPlaying==1 : true",
+    "playPause#1 → 0 : true",
+    "playPause#2 → 1 : true",
+    "next → العنوان تغيّر : true",
+    "prev → العنوان تغيّر : true (عاد للأصلي)"
+   ]
+  },
+  {
+   "id": "M.usb.src",
+   "group": "الوسائط",
+   "title": "موسيقى USB: setMusicSource (تحويل المصدر)",
+   "status": "VERIFIED",
+   "note": "setMusicSource يحوّل المصدر إلى USB",
+   "evidence": [
+    "setMusicSource: source قبل=4099 بعد=1 isPlaying=1"
+   ]
+  },
+  {
+   "id": "M.lib",
+   "group": "الوسائط",
+   "title": "مكتبة الوسائط (audio\/id3\/scan_state)",
+   "status": "VERIFIED",
+   "note": "المكتبة تُقرأ: 10 ملف صوتي",
+   "evidence": [
+    "library rows: audio=0 id3=10 video=0 image=0 txt=0 scan_state=0",
+    "library rows: audio=0 id3=10 video=0 image=0 txt=0 scan_state=0",
+    "library rows: audio=10 id3=10 video=0 image=0 txt=0 scan_state=1"
+   ]
+  },
+  {
+   "id": "M.radio.json",
+   "group": "الوسائط",
+   "title": "التقاط JSON الراديو والراديو شغّال (مفاتيح التردد)",
+   "status": "PARTIAL",
+   "note": "الراديو ما زال «off» في JSON",
+   "evidence": [
+    "domain1: class=radio result={\"AF\":2,\"EON\":true,\"HAVE… status=off"
+   ]
+  },
+  {
+   "id": "M.radio.tune",
+   "group": "الوسائط",
+   "title": "ضبط التردد freq (FM=0، AM=3)",
+   "status": "NOT_AVAILABLE",
+   "note": "لا تردد مقروء",
+   "evidence": []
+  },
+  {
+   "id": "M.radio.seek",
+   "group": "الوسائط",
+   "title": "البحث التالي RADIO_SREACH_R\/L (نطاق 4)",
+   "status": "NOT_AVAILABLE",
+   "note": "لا تردد مقروء",
+   "evidence": []
+  },
+  {
+   "id": "BT.state",
+   "group": "البلوتوث",
+   "title": "حالة الاتصال\/المصدر\/التركيز أثناء تشغيل موسيقى الهاتف",
+   "status": "VERIFIED",
+   "note": "الهاتف مربوط؛ اللقطة في الدليل",
+   "evidence": [
+    "أثناء تشغيل موسيقى الهاتف: source=4099 third=4096 focus=1 bt_connected=true key_bt=2 btcall=<unset> brokerBt=1",
+    "أثناء تشغيل موسيقى الهاتف: MCU_SOURCE=null SYS_MUTE=null"
+   ]
+  },
+  {
+   "id": "BT.ec",
+   "group": "البلوتوث",
+   "title": "استعلام EasyConnected\/BT عن الحالة (checkstatus)",
+   "status": "VERIFIED",
+   "note": "3 رد من EasyConnected\/البلوتوث",
+   "evidence": [
+    "replies: net.easyconn.bt.connected net.easyconn.mirror.out net.easyconn.link.out",
+    "replies: net.easyconn.bt.connected net.easyconn.mirror.out net.easyconn.link.out",
+    "replies: net.easyconn.bt.connected net.easyconn.mirror.out net.easyconn.link.out"
+   ]
+  },
+  {
+   "id": "BT.meta",
+   "group": "البلوتوث",
+   "title": "أي مصدر لعنوان\/فنان الأغنية (provider\/Settings\/EC\/بث)",
+   "status": "NOT_WORKING",
+   "note": "لا مصدر لاسم الأغنية متاح للتطبيق (provider\/Settings\/بث\/EasyConnected كلها صامتة)",
+   "evidence": []
+  },
+  {
+   "id": "BT.ctl.am",
+   "group": "البلوتوث",
+   "title": "تحكم عبر AudioManager.dispatchMediaKeyEvent",
+   "status": "NOT_WORKING",
+   "note": "AudioManager لا يصل إلى موسيقى البلوتوث",
+   "evidence": [
+    "أُرسل PLAY_PAUSE عبر AudioManager.dispatchMediaKeyEvent",
+    "المستخدم: لم تتغيّر"
+   ]
+  },
+  {
+   "id": "BT.ctl.mb",
+   "group": "البلوتوث",
+   "title": "تحكم عبر بث MEDIA_BUTTON لمستقبلات البلوتوث",
+   "status": "NOT_AVAILABLE",
+   "note": "لا مستقبل MEDIA_BUTTON في تطبيق البلوتوث (المسار غير موجود)",
+   "evidence": []
+  },
+  {
+   "id": "BT.ctl.acq",
+   "group": "البلوتوث",
+   "title": "مصافحة net.easyconn.a2dp.acquire (مسار أزرار المقود)",
+   "status": "VERIFIED",
+   "note": "المصافحة تفعّل تحكم المقود بموسيقى الهاتف",
+   "evidence": [
+    "قبل: source=4099 third=4096 focus=1 bt_connected=true key_bt=2 btcall=<unset> brokerBt=1",
+    "قبل: MCU_SOURCE=null SYS_MUTE=null",
+    "بعد: source=3 third=4096 focus=1 bt_connected=true key_bt=2 btcall=<unset> brokerBt=1",
+    "بعد: MCU_SOURCE=null SYS_MUTE=null",
+    "المستخدم: أزرار المقود حرّكت موسيقى الهاتف بعد المصافحة"
+   ]
+  },
+  {
+   "id": "BT.call",
+   "group": "البلوتوث",
+   "title": "جدول حالات المكالمة (رنين\/ردّ\/إنهاء)",
+   "status": "PARTIAL",
+   "note": "2\/3 مراحل سُجّلت (جدول القيم في الدليل؛ تُعتمد القيمة الثانية من كل زوج)",
+   "evidence": [
+    "رنين: btPhoneState=[0 2 0 2 7 3] sys.btcall=false brokerInCall=0",
+    "إنهاء: btPhoneState=[0 2 0 2] sys.btcall=true brokerInCall=1"
+   ]
+  },
+  {
+   "id": "BT.pb",
+   "group": "البلوتوث",
+   "title": "دفتر الهاتف وسجل المكالمات (إمكانية القراءة)",
+   "status": "NOT_WORKING",
+   "note": "لم تظهر صفوف جهات اتصال\/سجل خلال المهلة (المزوّد يعيد null أو فارغاً)",
+   "evidence": []
+  },
+  {
+   "id": "BT.life",
+   "group": "البلوتوث",
+   "title": "فصل\/إعادة اتصال البلوتوث وأثره على المصدر والكتم",
+   "status": "VERIFIED",
+   "note": "الفصل\/الوصل لا يترك الصوت مكتوماً (راجع اللقطات)",
+   "evidence": [
+    "قبل الفصل: source=3 third=4096 focus=1 bt_connected=true key_bt=2 btcall=<unset> brokerBt=1",
+    "قبل الفصل: MCU_SOURCE=null SYS_MUTE=null",
+    "بعد الفصل: source=3 third=4096 focus=1 bt_connected=false key_bt=0 btcall=<unset> brokerBt=0",
+    "بعد الفصل: MCU_SOURCE=null SYS_MUTE=null",
+    "بعد إعادة الاتصال: source=3 third=4096 focus=1 bt_connected=true key_bt=2 btcall=<unset> brokerBt=1",
+    "بعد إعادة الاتصال: MCU_SOURCE=null SYS_MUTE=null"
+   ]
+  },
+  {
+   "id": "K.pass",
+   "group": "أزرار المقود",
+   "title": "هل تصل أزرار المقود للتطبيق عبر قنوات سلبية؟ (لكل زر)",
+   "status": "NOT_WORKING",
+   "note": "الأزرار الحساسة: وصل للتطبيق 0 · عبر حدث الصوت فقط 0 · لم يصل 3 · متخطّى 2",
+   "evidence": [
+    "رفع الصوت (+) →  broker.volume=8",
+    "خفض الصوت (−) — يعيد المستوى السابق →  broker.volume=7",
+    "التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…",
+    "السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…",
+    "تشغيل\/إيقاف مؤقت → تُخطّي",
+    "زر ثانوي (إن وُجد: ▲ ▼ OK قائمة) → تُخطّي",
+    "رفع الصوت (+) →  broker.volume=10",
+    "خفض الصوت (−) — يعيد المستوى السابق →  broker.volume=9",
+    "التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…",
+    "السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…",
+    "تشغيل\/إيقاف مؤقت → لا إشارة وصلت للتطبيق",
+    "زر ثانوي (إن وُجد: ▲ ▼ OK قائمة) → تُخطّي",
+    "MODE \/ المصدر → لا إشارة وصلت للتطبيق",
+    "كتم (MUTE) → لا إشارة وصلت للتطبيق",
+    "الأمر الصوتي (VOICE) → تُخطّي",
+    "رد (أخضر) → لا إشارة وصلت للتطبيق",
+    "إنهاء (أحمر) → تُخطّي"
+   ]
+  },
+  {
+   "id": "K.src",
+   "group": "أزرار المقود",
+   "title": "وصول الأزرار بعد الاستحواذ على مصدر الصوت (Logic نطاق 2)",
+   "status": "VERIFIED",
+   "note": "Logic domain-2 سلّم 2 ضغطات للتطبيق",
+   "evidence": [
+    "التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…",
+    "السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…",
+    "تشغيل\/إيقاف مؤقت → تُخطّي",
+    "التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…",
+    "السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…",
+    "تشغيل\/إيقاف مؤقت → تُخطّي",
+    "التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…",
+    "السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…",
+    "تشغيل\/إيقاف مؤقت → تُخطّي"
+   ]
+  },
+  {
+   "id": "K.mscs",
+   "group": "أزرار المقود",
+   "title": "وصولها عبر MediaSession\/MEDIA_BUTTON القياسي",
+   "status": "NOT_WORKING",
+   "note": "لم تصل أي ضغطة عبر MediaSession\/MEDIA_BUTTON",
+   "evidence": [
+    "MediaSession active=false",
+    "التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…",
+    "السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…",
+    "تشغيل\/إيقاف مؤقت → تُخطّي",
+    "MediaSession active=false",
+    "التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…",
+    "السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…",
+    "تشغيل\/إيقاف مؤقت → تُخطّي"
+   ]
+  },
+  {
+   "id": "K.mcu",
+   "group": "أزرار المقود",
+   "title": "مستمع أزرار MCU (نطاق 4) وتنسيق الـ Parcel",
+   "status": "VERIFIED",
+   "note": "وصلت 3 ضغطات خام (التنسيق في الدليل)",
+   "evidence": [
+    "registDataChangedListener(4) -> 1",
+    "رفع الصوت (+) → [mcu.hard[d=4 cmd=3 arg=4 raw=00 00 40 00 26 00 00 00 61 00 6E 00 64 00 72 00 6F…]] broker.volume=8",
+    "التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…",
+    "السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…",
+    "unregistDataChangedListener(4) -> 1",
+    "registDataChangedListener(4) -> 1",
+    "رفع الصوت (+) → [mcu.hard[d=4 cmd=3 arg=4 raw=00 00 40 00 26 00 00 00 61 00 6E 00 64 00 72 00 6F…]] broker.volume=10",
+    "التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…",
+    "السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…",
+    "unregistDataChangedListener(4) -> 1"
+   ]
+  },
+  {
+   "id": "K.after",
+   "group": "أزرار المقود",
+   "title": "سلامة الأزرار الأصلية بعد الاختبارات",
+   "status": "VERIFIED",
+   "note": "الأزرار الأصلية سليمة بعد الاختبارات",
+   "evidence": []
+  },
+  {
+   "id": "S.beep",
+   "group": "أخرى",
+   "title": "بث الصفارة (data=4608) هل تُسمع؟",
+   "status": "VERIFIED",
+   "note": "بث الصفارة يعمل",
+   "evidence": [
+    "أُرسل com.zhonghong.android.key data=4608"
+   ]
+  },
+  {
+   "id": "S.screenoff",
+   "group": "أخرى",
+   "title": "إطفاء الشاشة close_screen وإيقاظها باللمس",
+   "status": "VERIFIED",
+   "note": "الإطفاء يعمل والإيقاظ باللمس يعمل",
+   "evidence": [
+    "أُرسل com.zhonghong.logic.close_screen"
+   ]
+  },
+  {
+   "id": "S.lighter",
+   "group": "أخرى",
+   "title": "الجهاز المركّب مكان ولاعة السيارة",
+   "status": "UNRESOLVED",
+   "note": "لم تكتمل اللقطات",
+   "evidence": []
+  },
+  {
+   "id": "S.overlay",
+   "group": "أخرى",
+   "title": "نافذة عائمة TYPE_PHONE",
+   "status": "VERIFIED",
+   "note": "OK",
+   "evidence": []
+  }
+ ]
+}

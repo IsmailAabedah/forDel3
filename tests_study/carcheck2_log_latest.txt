@@ -1,0 +1,1646 @@
+[   0.093] CarCheck 2.3 started pid=2765
+[   0.119] EV[V.sleep] فجوة 1091 د (elapsed +-1348 ث، uptime +-1348 ث): إعادة تشغيل كاملة للنظام (عدّاد الوقت أُعيد)
+[   0.120] RESULT V.sleep = VERIFIED | 1 فجوة محلَّلة — راجع الدليل
+[   0.132] CanService: bindService=true
+[   0.270] CAN registerCallback OK
+[   0.306] Logic registerLogicCallback(domain 1) OK
+[   0.308] Logic registerLogicCallback(domain 2) OK
+[   0.344] SystemStateService: bindService=true
+[   0.508] State registerCallBack OK
+[   0.514] UsbMusicService: bindService=true
+[   0.521] USB registerDataChange OK
+[   0.541] BCAST android.media.MASTER_MUTE_CHANGED_ACTION android.media.EXTRA_MASTER_VOLUME_MUTED=false
+[   0.545] KeySpy: listening to 49 broadcast actions
+[  11.266] CAN-CHG FLTyrePressureValue 88 -> 87
+[  11.266] CAN-CHG FLTyreTemperatureValue 54 -> 55
+[  23.235] 
+[  23.236] ===== 1. البيئة والصلاحيات =====
+[  23.238] MODEL=AOSP on zh_dragon DEVICE=zh_dragon SDK=25 FINGERPRINT=Android/aosp_zh_dragon/zh_dragon:7.1.2/N2G48H/builde02141541:userdebug/release-keys
+[  23.239] DISPLAY=DisplayMetrics{density=1.5, width=952, height=600, scaledDensity=1.5, xdpi=213.0, ydpi=213.0}
+[  23.305] id: uid=10030(u0_a30) gid=10030(u0_a30) groups=10030(u0_a30),3002(net_bt),9997(everybody),50030(all_a30) context=u:r:untrusted_app:s0:c512,c768
+[  23.306] prop ro.boot.selinux = permissive
+[  23.306] prop sys.btcall = <unset>
+[  23.307] prop sys.innavi = <unset>
+[  23.307] prop sys.carlifevr = false
+[  23.307] prop sys.stream.duckvalue = <unset>
+[  23.308] prop zh.navi.pidlist = 1238,1655
+[  23.308] prop persist.sys.default.launcher = com.zhonghong.launcher/com.zhonghong.launcher.activity.LauncherActivity
+[  23.308] prop ro.kernel.android.mcu = ttyAMA2
+[  23.309] prop ro.kernel.android.bt = goc_serial
+[  23.309] prop persist.phone.easyconnect = true
+[  23.311] prop ro.zh.multi.audio_channel = true
+[  23.324] EV[ENV.perm] canWrite=true overlay=true WRITE_EXTERNAL_STORAGE=Y ACCESS_FINE_LOCATION=Y BLUETOOTH=Y WRITE_SETTINGS=Y SYSTEM_ALERT_WINDOW=Y MODIFY_AUDIO_SETTINGS=Y
+[  23.324] RESULT ENV.perm = VERIFIED | كل الصلاحيات ممنوحة
+[  23.328] Settings.System back_state = false
+[  23.330] Settings.System bt_connected = true
+[  23.330] Settings.System key_bluetooth_state = 2
+[  23.331] Settings.System key_signal_state = 5
+[  23.332] Settings.System key_battery_state = 3
+[  23.333] Settings.System navi_mix_value = null
+[  23.333] Settings.System screen_brightness = 230
+[  23.334] Settings.System screen_brightness_mode = null
+[  23.337] Settings.System system_state_aux = 0
+[  23.340] Settings.System time_12_24 = 24
+[  23.344] audio stream 0: vol=12 max=30
+[  23.346] audio stream 1: vol=30 max=30
+[  23.348] audio stream 2: vol=30 max=30
+[  23.349] audio stream 3: vol=7 max=30
+[  23.350] audio stream 4: vol=0 max=30
+[  23.351] audio stream 5: vol=30 max=30
+[  23.352] audio stream 6: vol=30 max=30
+[  23.355] audio stream 7: vol=30 max=30
+[  23.359] audio stream 8: vol=7 max=30
+[  23.365] audio stream 9: vol=7 max=30
+[  23.369] audio stream 10: vol=10 max=30
+[  23.370] audio stream 11: IllegalArgumentException
+[  23.374] audio: musicActive=false mode=0 a2dpOn=false scoOn=false speaker=false
+[  23.377] audio outputs types: 2
+[  23.383] telephony callState=0
+[  23.384] Android BluetoothAdapter: none
+[  23.385] 
+[  23.386] ===== 2. الحزم والمكوّنات المصدّرة =====
+[  23.476] ##### com.zh.auxin v202110211840 (240105)
+[  23.476]   ACT com.zh.auxin.MainActivity exp=null [android.intent.action.MAIN, android.intent.action.VIEW]
+[  23.477] ##### com.zhonghong.mediaconfigtool v202009281030 (20180928)
+[  23.478]   ACT com.zhonghong.mediaconfigtool.MainActivity exp=null [android.intent.action.MAIN]
+[  23.478]   REC com.zhonghong.mediaconfigtool.receiver.USBReceiver exp=false [android.intent.action.MEDIA_MOUNTED, android.intent.action.MEDIA_UNMOUNTED, android.intent.action.MEDIA_EJECT]
+[  23.478] ##### com.zhonghong.aidlserver v1.0 (1)
+[  23.478]   ACT com.zhonghong.aidlserver.MainActivity exp=null [android.intent.action.MAIN]
+[  23.478]   SER com.zhonghong.aidlserver.service.SystemStateService exp=true [com.zhonghong.aidlserver.service.SystemStateService]
+[  23.478]   SER com.zhonghong.aidlserver.service.SystemStateService2 exp=true [com.zhonghong.aidlserver.service.SystemStateService2]
+[  23.478] ##### com.polstar.polnav6 v6.0.30 (1)
+[  23.478]   SER .PolnavELService exp=null [com.polstar.polnav6.IPolnavELService]
+[  23.479]   ACT .MainActivity exp=null [android.intent.action.MAIN]
+[  23.479]   REC .ShutdownReceiver exp=null [android.intent.action.ACTION_SHUTDOWN, android.intent.action.QUICKBOOT_POWEROFF]
+[  23.479]   REC .CoordinateReceiver exp=null [com.polstar.navi.COORDINATE]
+[  23.479] ##### com.zhonghong.launcher v202401051430 (230105)
+[  23.479]   ACT com.zhonghong.launcher.activity.LauncherActivity exp=null [android.intent.action.MAIN]
+[  23.479]   ACT com.zhonghong.launcher.activity.MediaActivity exp=null [com.zhonghong.launcher.MEDIA_ACTION]
+[  23.479]   ACT com.zhonghong.launcher.activity.NaviActivity exp=null [com.zhonghong.launcher.NAVI_ACTION]
+[  23.479]   REC com.zhonghong.launcher.receiver.BootReceiver exp=false [com.zhonghong.zuiserver.BROADCAST]
+[  23.479] ##### com.zhonghong.logic v202401051107 (20240105)
+[  23.480]   ACT com.zhonghong.logic.MainActivity exp=null [android.intent.action.MAIN]
+[  23.480]   REC com.zhonghong.logic.receiver.BootReceiver exp=null [android.intent.action.BOOT_COMPLETED]
+[  23.480]   SER com.zhonghong.logic.service.LogicService exp=null [com.zhonghong.logic.service.LogicService]
+[  23.481] ##### com.zhonghong.yzpicture v202206021631 (1)
+[  23.481]   ACT com.zhonghong.yzpicture.view.MainActivity exp=true [android.intent.action.MAIN, android.intent.action.VIEW, com.zhonghong.usb_music_activity]
+[  23.481] ##### com.zhonghong.bluetooth v202401051453 (240105)
+[  23.482]   ACT com.zhonghong.bluetooth.MainActivity exp=null [android.intent.action.MAIN, android.bluetooth_btsettings, android.bluetooth_btdial]
+[  23.482]   ACT com.zhonghong.bluetooth.MusicActivity exp=null [android.bluetooth_btmusic]
+[  23.482]   SER com.zhonghong.bluetooth.service.BtCtrlManagerService exp=null [com.zhonghong.bluetooth.START_BtCtrlService]
+[  23.483]   REC com.zhonghong.bluetooth.receiver.BootReceiver exp=false [com.zhonghong.zuiserver.BROADCAST]
+[  23.485]   REC com.zhonghong.bluetooth.receiver.UpdateSystemReceiver exp=true [zhonghong.intent.action.START_UPDATE, zhonghong.intent.action.END_UPDATE, com.zhonghong.bluetooth.call_last_number]
+[  23.485]   REC com.zhonghong.bluetooth.receiver.EasyConnectedReceiver exp=true [net.easyconn.bt.checkstatus, net.easyconn.bt.connected, net.easyconn.app.quit, net.easyconn.a2dp.release, net.easyconn.a2dp.acquire, net.easyconn.bt.connect, net.easyconn.connection.break]
+[  23.485]   PRO com.zhonghong.bluetooth.provider.BtInfoProvider exp=true []
+[  23.485] ##### com.zhonghong.update v202302071016 (20230207)
+[  23.485]   ACT .MainActivity exp=null [android.intent.action.MAIN]
+[  23.485]   SER com.zhonghong.update.service.UpdateService exp=true [com.zhonghong.ctrl_update]
+[  23.485] ##### com.zhonghong.can v2024.01.05 (2)
+[  23.486]   SER com.zhonghong.can.CanService exp=true [com.zhonghong.intent.action.can]
+[  23.486] ##### com.zhonghong.mcu v20170117 (20170117)
+[  23.486]   SER com.zhonghong.mcu.McuUpdateService exp=null [com.zhonghong.mcu.START_MCUUPDATE]
+[  23.486]   SER com.zhonghong.mcuupdate.aidlserver.McuCtrlServer exp=null [com.zhonghong.action.mcuupdate]
+[  23.486] ##### com.car.phoneprovider v20180720 (20180720)
+[  23.486]   ACT com.car.phoneprovider.ui.MainActivity exp=null [android.intent.action.MAIN]
+[  23.487]   PRO com.car.phoneprovider.provider.PhoneProvider exp=true []
+[  23.487] ##### com.zh.settings v202401051446 (230105)
+[  23.487]   ACT com.zh.settings.MainActivity exp=null [android.intent.action.MAIN, com.zhonghong.action.set]
+[  23.487]   ACT com.zh.settings.EqActivity exp=null [com.zhonghong.action.eq]
+[  23.487]   SER com.zh.settings.service.SetService exp=null [com.zhonghong.action.set]
+[  23.487] ##### com.zhonghong.carsetting v202401171303 (240117)
+[  23.488]   ACT com.zhonghong.carsetting.MainActivity exp=null [android.intent.action.MAIN]
+[  23.488] ##### com.zh.yzradio v202211090303 (2)
+[  23.488]   ACT com.zh.yzradio.MainActivity exp=null [android.intent.action.MAIN, android.intent.action.VIEW]
+[  23.488] ##### com.zhonghong.mediascan2 v20230321.1.0 (20230321)
+[  23.488]   ACT com.zhonghong.mediascan.MainActivity exp=null [android.intent.action.MAIN]
+[  23.488]   PRO com.zhonghong.mediascan.provider.MediaProvider exp=true []
+[  23.488] ##### com.zhonghong.yzmusic v202303211539 (2)
+[  23.488]   ACT com.zhonghong.yzmusic.view.MainActivity exp=true [android.intent.action.MAIN, android.intent.action.MAIN, android.intent.action.VIEW, com.zhonghong.usb_music_activity, com.zhonghong.usb_music_list, com.zhonghong.intent.action.music]
+[  23.488]   SER com.zhonghong.music.model.service.UsbMusicService exp=true [com.zhonghong.usb_music_action]
+[  23.488] ##### com.zhonghong.yzvideo v20240105.01 (7)
+[  23.489]   ACT com.zhonghong.yzvideo.view.MainActivity exp=null [android.intent.action.MAIN, android.intent.action.VIEW, com.zhonghong.video_activity]
+[  23.489]   SER com.zhonghong.yzvideo.service.VideoService exp=true [com.zhonghong.usb_video_action]
+[  23.489] ##### net.easyconn v6.8-d81aed1c8-202208021900 (1559027)
+[  23.489]   ACT net.easyconn.ui.Xzc01MainActivity exp=null [android.intent.action.MAIN, net.easyconn6.mainactivity]
+[  23.489]   REC net.easyconn.broadcast.UsbIntentReceiver exp=null [android.hardware.usb.action.USB_DEVICE_ATTACHED, android.hardware.usb.action.USB_DEVICE_DETACHED, ACTION_USB_DEVICE_PERMISSION]
+[  23.489]   SER net.easyconn.framework.sdkservice.EasyConnectProxyService exp=true [net.easyconn.proxy.service]
+[  23.490]   SER net.easyconn.airplay.MediaRenderService exp=true [com.carbit.ios]
+[  23.490]   REC net.easyconn.framework.broadcast.BroadcastManager$EcShortcutBroadcastReceiver exp=true [net.easyconn.start.ec]
+[  23.490]   REC net.easyconn.framework.broadcast.BroadcastManager$EcConnectStateReceiver exp=true [net.easyconn.connect.checkstatus, net.easyconn.link.checkstatus]
+[  23.490] ##### com.zh.test v202301041609 (20230104)
+[  23.490]   ACT .MainActivity exp=null [android.intent.action.MAIN]
+[  23.490]   REC com.zh.test.fragment.broadcast.BootReceiver exp=null [android.intent.action.BOOT_COMPLETED]
+[  23.491] ##### org.rajman.neshan.traffic.tehran.navigator v9.8.3.1-CAR (70181)
+[  23.491]   ACT org.rajman.neshan.ui.activity.MainActivity exp=null [android.intent.action.MAIN, android.location.PROVIDERS_CHANGED, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW, android.intent.action.VIEW]
+[  23.491]   ACT org.rajman.authentication.view.LoginActivity exp=null [android.intent.action.VIEW]
+[  23.491]   ACT org.rajman.neshan.ui.activity.PersonalPointActivity exp=null [android.intent.action.VIEW]
+[  23.491]   ACT org.rajman.neshan.ui.activity.WebViewActivity exp=null [android.intent.action.VIEW]
+[  23.492]   ACT org.rajman.neshan.ui.activity.LeaderBoardActivity exp=null [android.intent.action.VIEW]
+[  23.492]   ACT org.rajman.neshan.ui.profile.ProfileActivity exp=null [android.intent.action.VIEW]
+[  23.492]   ACT org.rajman.neshan.ui.editProfile.EditProfileActivity exp=null [android.intent.action.VIEW]
+[  23.492]   ACT org.rajman.neshan.inbox.ui.activity.InboxActivity exp=null [android.intent.action.VIEW]
+[  23.492]   ACT org.rajman.neshan.inbox.ui.activity.InboxMessageActivity exp=null [android.intent.action.VIEW]
+[  23.492]   ACT org.rajman.neshan.ui.contribute.pvc.PvcActivity exp=null [android.intent.action.VIEW]
+[  23.492]   ACT org.rajman.neshan.kikojast.ui.main.KiKojastActivity exp=null [android.intent.action.VIEW]
+[  23.492]   ACT org.rajman.neshan.ui.contribute.addPoint.AddPointActivity exp=null [android.intent.action.VIEW]
+[  23.493]   ACT org.rajman.neshan.offline.views.OfflineActivity exp=null [android.intent.action.VIEW]
+[  23.493]   SER org.rajman.neshan.pushNotification.FcmService exp=false [com.google.firebase.MESSAGING_EVENT]
+[  23.493]   REC org.rajman.neshan.odmatrox.ODReceiver exp=null [android.net.wifi.WIFI_STATE_CHANGED, android.intent.action.BOOT_COMPLETED, android.intent.action.QUICKBOOT_POWERON, android.location.PROVIDERS_CHANGED]
+[  23.493]   SER org.rajman.authentication.auth.AuthenticatorService exp=true [android.accounts.AccountAuthenticator]
+[  23.493]   SER org.rajman.neshan.explore.data.logger.UploadLogJobIntentService exp=true []
+[  23.493]   SER com.google.android.gms.auth.api.signin.RevocationBoundService exp=true []
+[  23.493]   SER com.google.firebase.messaging.FirebaseMessagingService exp=false [com.google.firebase.MESSAGING_EVENT]
+[  23.493]   REC com.google.firebase.iid.FirebaseInstanceIdReceiver exp=true [com.google.android.c2dm.intent.RECEIVE]
+[  23.493]   SER androidx.work.impl.background.systemjob.SystemJobService exp=true []
+[  23.494]   REC androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy exp=false [android.intent.action.ACTION_POWER_CONNECTED, android.intent.action.ACTION_POWER_DISCONNECTED]
+[  23.494]   REC androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy exp=false [android.intent.action.BATTERY_OKAY, android.intent.action.BATTERY_LOW]
+[  23.494]   REC androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy exp=false [android.intent.action.DEVICE_STORAGE_LOW, android.intent.action.DEVICE_STORAGE_OK]
+[  23.494]   REC androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy exp=false [android.net.conn.CONNECTIVITY_CHANGE]
+[  23.494]   REC androidx.work.impl.background.systemalarm.RescheduleReceiver exp=false [android.intent.action.BOOT_COMPLETED, android.intent.action.TIME_SET, android.intent.action.TIMEZONE_CHANGED]
+[  23.494]   REC androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver exp=false [androidx.work.impl.background.systemalarm.UpdateProxies]
+[  23.494]   REC androidx.work.impl.diagnostics.DiagnosticsReceiver exp=true [androidx.work.diagnostics.REQUEST_DIAGNOSTICS]
+[  23.495] ##### com.zhonghong.uuidtool v202011241500 (20201124)
+[  23.495]   ACT com.zhonghong.uuidtool.MainActivity exp=null [android.intent.action.MAIN]
+[  23.495]   REC com.zhonghong.receiver.USBBroadcastReceiver exp=false [android.intent.action.MEDIA_MOUNTED, android.intent.action.MEDIA_EJECT]
+[  23.495] ##### com.zhonghong.screensaver v202209191426 (20220919)
+[  23.495]   SER com.zhonghong.screensaver.service.ScreenService exp=true [com.zhonghong.screensaver.ScreenService]
+[  23.495]   REC com.zhonghong.screensaver.receiver.MountBroadcastReceiver exp=false [android.intent.action.MEDIA_MOUNTED, android.intent.action.MEDIA_EJECT, android.intent.action.MEDIA_UNMOUNTED, android.intent.action.BOOT_COMPLETED]
+[  23.495] EV[ENV.inv] versions: com.zh.auxin v202110211840; zh.mediaconfigtool v202009281030; zh.aidlserver v1.0; com.polstar.polnav6 v6.0.30; zh.launcher v202401051430; zh.logic v202401051107; zh.yzpicture v202206021631; 
+[  23.496] EV[ENV.inv] zh.bluetooth v202401051453; zh.update v202302071016; zh.can v2024.01.05; zh.mcu v20170117; com.car.phoneprovider v20180720; com.zh.settings v202401051446; zh.carsetting v202401171303; com.zh.yzradio v
+[  23.496] EV[ENV.inv] 202211090303; zh.mediascan2 v20230321.1.0; zh.yzmusic v202303211539; zh.yzvideo v20240105.01; net.easyconn v6.8-d81aed1c8-202208021900; com.zh.test v202301041609; org.rajman.neshan.traffic.tehran.navi
+[  23.496] EV[ENV.inv] gator v9.8.3.1-CAR; zh.uuidtool v202011241500; zh.screensaver v202209191426; 
+[  23.496] EV[ENV.inv] factory/related packages found: 23; distinct actions: 68
+[  23.497] EV[ENV.inv] MEDIA_BUTTON receivers: com.estrongs.android.pop/com.estrongs.android.pop.app.AudioPlayerService$MediaButtonReceiver
+[  23.499] RESULT ENV.inv = VERIFIED | 23 حزمة؛ 68 action مختلفة (انظر السجل لقائمة كل مكوّن)
+[  23.527] BCAST android.net.wifi.WIFI_STATE_CHANGED previous_wifi_state=2 wifi_state=3
+[  23.555] CAN-CHG FLTyrePressureValue 87 -> 88
+[  23.557] CAN-CHG FLTyreTemperatureValue 55 -> 54
+[  23.610] KeySpy: listening to 99 broadcast actions
+[  23.611] 
+[  23.611] ===== 3. الخدمات المسجّلة =====
+[  23.622] service count = 86
+[  23.622]   service: zhupdate_service
+[  23.622]   service: _logic_service
+[  23.623]   service: network_time_update_service
+[  23.623]   service: updatelock
+[  23.623]   service: wifiscanner
+[  23.623]   service: webviewupdate
+[  23.624]   service: zhonghong.mcu
+[  23.626] getService(zhbt_service) -> null
+[  23.628] getService(zh_can_service) -> null
+[  23.629] getService(_logic_service) -> binder com.logic.common.aidl.ILogicInterface
+[  23.630] getService(zhonghong.mcu) -> binder android.zhonghong.IMcuService
+[  23.631] getService(zhupdate_service) -> binder com.zhonghong.update.aidl.IUpdateInterface
+[  23.632] 
+[  23.632] ===== 4. CAN =====
+[  23.634] descriptor = com.zhonghong.cancommon.ICanInterface
+[  23.648] EV[SVC.can] decoded signals = 159 ; السرعة 0 كم/س  |  الغيار P  |  الطاقة ON  |  اليد ✓  |  فرامل ✗
+[  23.648] EV[SVC.can] odometer raw32 = 35179735 m -> 35179 km
+[  23.648] RESULT SVC.can = VERIFIED | 159 إشارة مفكوكة
+[  23.649] 
+[  23.649] ===== 5. Logic =====
+[  23.650] descriptor = com.logic.common.aidl.ILogicInterface
+[  23.651] getValue(isAccOn) = true
+[  23.651] getValue(isPowerOn) = true
+[  23.652] getValue(isInBackState) = false
+[  23.652] getValue(isIllon) = false
+[  23.653] getValue(isRunning) = true
+[  23.653] getValue(getAvmState) = 0
+[  23.654] getValue(isAuxState) = false
+[  23.654] getValue(getSourceId) = 4099
+[  23.655] getValue(getThirdSourceId) = 4096
+[  23.655] getValue(getFocusState) = 1
+[  23.656] source 0: hasFocus=false focusState=-1
+[  23.657] source 1: hasFocus=false focusState=-1
+[  23.657] source 3: hasFocus=false focusState=-1
+[  23.658] source 13: hasFocus=false focusState=-1
+[  23.659] source 14: hasFocus=false focusState=-1
+[  23.660] source 15: hasFocus=false focusState=-1
+[  23.660] EV[SVC.logic] getters ok 10/10; domains registered mask=6
+[  23.660] RESULT SVC.logic = VERIFIED | قراءة 10/10، تسجيل النطاقين 1+2 mask=6
+[  23.661] 
+[  23.661] ===== 6. MCU (قراءة) =====
+[  23.662] getTest() = 100
+[  23.668] EV[SVC.mcu] domain 1 keys: AF=n:2 EON=b:true HAVESIG=b:false PTY=n:127 RADIO_AREA=n:0 RADIO_NAME=s: RADIO_PLAYSTATE=n:1 RADIO_SREACH_STATE=b:false RADIO_TEXT=s: TA_MODE=b:false TP=b:false aps=b:false freq=n:<digi
+[  23.668] EV[SVC.mcu] ts> getfreq=n:<digits> loc=b:false scan=n:0 st=b:true stind=b:false
+[  23.675] EV[SVC.mcu] domain 2 keys: AM_LIMITER=n:10 FM_LIMITER=n:9 PART_NUM_DATA=<hidden> PRODUCT_ID_DATA=<hidden> SYS_ARMSAVE1=n:13 SYS_ARMSAVE2=n:0 SYS_ARMSAVE3=n:0 SYS_AUDIOMODE=n:5 SYS_BEEP=b:true SYS_BEEPVOL=n:2 SYS_
+[  23.675] EV[SVC.mcu] BTVOL=n:12 SYS_DAY=n:17 SYS_FLAG=n:128 SYS_GPSVOL=n:10 SYS_HOUR=n:4 SYS_LOUD=b:false SYS_MID=n:7 SYS_MINUTE=n:55 SYS_MONTH=n:11 SYS_MUTE=b:false SYS_SECOND=n:9 SYS_SYSFLAG2=n:6 SYS_TIME12H=b:false SYS
+[  23.675] EV[SVC.mcu] _TTSVOL=n:0 SYS_USER_BASS=n:7 SYS_USER_MID=n:7 SYS_USER_TREB=n:7 SYS_VOL=n:7 SYS_YEAR=n:56 TFT1=b:true TUID_DATA=<hidden> VIN_DATA=<hidden> audiobal=n:7 audiofade=n:7 backlight=n:80 bass=n:10 canver=s
+[  23.675] EV[SVC.mcu] :[0,0,0,0,0,0,0,0,0… carspeed_volume=n:0 defvol=n:25 mcu103ver=s:[0,0,0,0,0,0,0,0,0… mcuver=s:[12,28,37,232,7,1,… mcuverinside=s:[0,0,0,0,0,0,0,0,0… setautobrighton=b:true treb=n:7
+[  23.679] EV[SVC.mcu] domain 3 keys: ACC_STATE=b:true BACK_SIGNAL=b:false BPOWER_ON=b:false CAR_RUN=b:true ILL_STATE=b:false MCU_SOURCE=n:15 MCU_STATE=n:0 NEED_SHOWDIALOG=n:0 POWER_STATE=b:true RADAR_BEEP=n:0 RESERVED_BLOC
+[  23.679] EV[SVC.mcu] K=s:{"BLOCK_NO0":0,"BL… SOURCE_VAILFLAG=n:<digits>
+[  23.680] domain 8 offline-config: ok=1 len=31
+[  23.680] RESULT SVC.mcu = VERIFIED | قراءة النطاقات 1-3: 3/3
+[  23.681] 
+[  23.681] ===== 7. وسيط الحالة =====
+[  23.686] EV[SVC.state] network=0 btConnected=1 inCall=0
+[  23.686] RESULT SVC.state = VERIFIED | net=0 bt=1 call=0
+[  23.689] SystemStateService2: bindService=true
+[  23.720] EV[SVC.state2] state2 (cat,type)=bool/int: 1001=1/0 1002=0/0 1003=1/0 1004=0/7 1005=0/0 1006=0/0 1007=1/0 1009=0/0 1010=0/0 1012=0/0 2001=1/0 2002=0/0 2003=0/0 2004=0/0 2005=0/0 3001=0/0 errors=0
+[  23.720] RESULT SVC.state2 = VERIFIED | 5 مفتاح يعيد قيمة غير افتراضية
+[  23.721] 
+[  23.721] ===== 8. USB والفيديو والمكتبة =====
+[  23.723] EV[SVC.usb] isPlaying=0 titleLen=48 hash=40f9b0 artistLen=8 albumLen=0
+[  23.724] RESULT SVC.usb = VERIFIED | ربط وقراءة ومستمع
+[  23.742] VideoService: bindService=true
+[  26.742] VideoService: no connection within 3000 ms
+[  26.746] RESULT SVC.video = NOT_AVAILABLE | لا Binder (كما هو متوقع: onBind=null) — استخدم نشاط الفيديو الأصلي
+[  26.818] EV[M.lib] library rows: audio=10 id3=10 video=0 image=0 txt=0 scan_state=1
+[  26.819] RESULT M.lib = VERIFIED | المكتبة تُقرأ: 10 ملف صوتي
+[  26.819] 
+[  26.820] ===== 9. البلوتوث (سلبي) و EasyConnected =====
+[  26.821] sys.btcall=<unset>
+[  26.821] Settings.System bt_connected = true
+[  26.821] Settings.System key_bluetooth_state = 2
+[  26.821] Settings.System key_signal_state = 5
+[  26.821] Settings.System key_battery_state = 3
+[  26.827] broker btConnected=1 inCall=0
+[  26.827] zhbt_service = null
+[  26.830] BT:BtCtrlManagerService: bindService=true
+[  28.331] BT:BtCtrlManagerService: no connection within 1500 ms
+[  28.333] bind com.zhonghong.bluetooth.service.BtCtrlManagerService -> no binder
+[  28.337] BT:BtService: bindService=false
+[  28.337] bind com.zhonghong.bluetooth.service.BtService -> no binder
+[  28.339] BT:BtMusicService: bindService=false
+[  28.339] bind com.zhonghong.bluetooth.BtMusicService -> no binder
+[  28.403] BCAST net.easyconn.bt.connected 
+[  28.425] BCAST net.easyconn.mirror.out 
+[  28.428] BCAST net.easyconn.link.out 
+[  31.344] EV[BT.ec] replies: net.easyconn.bt.connected net.easyconn.mirror.out net.easyconn.link.out
+[  31.344] RESULT BT.ec = VERIFIED | 3 رد من EasyConnected/البلوتوث
+[  31.345] 
+[  31.345] ===== 10. مزوّدات الهاتف =====
+[  31.365] com.zhonghong.bluetooth.provider.btinfo/btbase type=null -> rows=1 cols=10
+[  31.372] com.zhonghong.bluetooth.provider.btinfo/btmusic type=null -> rows=1 cols=6
+[  31.377] com.zhonghong.bluetooth.provider.btinfo/btcontacts type=null -> rows=0 cols=3
+[  31.393] com.car.phone_data/contacts type=null -> null cursor
+[  31.417] com.car.phone_data/call_log type=null -> null cursor
+[  31.442] com.car.phone_data/contacts_favorite type=null -> rows=0 cols=7
+[  31.443] 
+[  31.443] ===== 11. متفرقات (إدخال، HOME، سجلات، نافذة عائمة) =====
+[  31.795] EV[ENV.input] input devices: [Goodix Capacitive TouchScreen -> event0]
+[  31.796] RESULT ENV.input = VERIFIED | 1 جهاز إدخال
+[  31.808] EV[ENV.home] HOME candidates: com.zhonghong.launcher com.wicardtech.wicardcl com.android.settings ; default=android
+[  31.809] RESULT ENV.home = VERIFIED | المرشحون: 3
+[  31.809] CAN-CHG RRTyrePressureValue 85 -> 87
+[  31.938] EV[ENV.logcat] logcat lines visible (last 300): 29
+[  31.938] RESULT ENV.logcat = VERIFIED | سجلات التطبيقات الأخرى مقروءة
+[  33.160] RESULT S.overlay = VERIFIED | OK
+[  33.161] 
+[  33.162] ===== 12. الكتابة القابلة للتراجع =====
+[  33.168] MCU write d2 {"SYS_VOL":6} -> 1
+[  33.773] EV[W.vol] SYS_VOL: كتابة 6 rc=1 قراءة=6 ✓
+[  33.774] MCU write d2 {"SYS_VOL":7} -> 1
+[  34.277] RESULT W.vol = VERIFIED | ناجح 1 · فاشل 0 · غير موجود 0
+[  34.285] MCU write d2 {"SYS_MUTE":1} -> 1
+[  34.889] EV[W.mute] SYS_MUTE: كتابة 1 rc=1 قراءة=true ✓
+[  34.891] MCU write d2 {"SYS_MUTE":0} -> 1
+[  35.397] EV[W.mute] SYS_MUTE: الشكل المقبول = integer 0/1
+[  35.397] RESULT W.mute = VERIFIED | ناجح 1 · فاشل 0 · غير موجود 0
+[  35.406] MCU write d2 {"SYS_LOUD":1} -> 1
+[  35.911] CAN-CHG FLTyreTemperatureValue 54 -> 55
+[  36.009] EV[W.loud] SYS_LOUD: كتابة 1 rc=1 قراءة=true ✓
+[  36.010] MCU write d2 {"SYS_LOUD":0} -> 1
+[  36.517] EV[W.loud] SYS_LOUD: الشكل المقبول = integer 0/1
+[  36.517] RESULT W.loud = VERIFIED | ناجح 1 · فاشل 0 · غير موجود 0
+[  36.524] MCU write d2 {"SYS_BEEP":0} -> 1
+[  37.126] EV[W.beep] SYS_BEEP: كتابة 0 rc=1 قراءة=false ✓
+[  37.127] MCU write d2 {"SYS_BEEP":1} -> 1
+[  37.631] EV[W.beep] SYS_BEEP: الشكل المقبول = integer 0/1
+[  37.635] MCU write d2 {"SYS_BEEPVOL":1} -> 1
+[  38.238] EV[W.beep] SYS_BEEPVOL: كتابة 1 rc=1 قراءة=1 ✓
+[  38.241] MCU write d2 {"SYS_BEEPVOL":2} -> 1
+[  38.745] RESULT W.beep = VERIFIED | ناجح 2 · فاشل 0 · غير موجود 0
+[  38.749] MCU write d2 {"bass":11} -> 1
+[  39.352] EV[W.tone] bass: كتابة 11 rc=1 قراءة=11 ✓
+[  39.353] MCU write d2 {"bass":10} -> 1
+[  39.862] MCU write d2 {"SYS_MID":8} -> 1
+[  40.465] EV[W.tone] SYS_MID: كتابة 8 rc=1 قراءة=8 ✓
+[  40.465] MCU write d2 {"SYS_MID":7} -> 1
+[  40.973] MCU write d2 {"treb":8} -> 1
+[  41.576] EV[W.tone] treb: كتابة 8 rc=1 قراءة=8 ✓
+[  41.577] MCU write d2 {"treb":7} -> 1
+[  42.083] RESULT W.tone = VERIFIED | ناجح 3 · فاشل 0 · غير موجود 0
+[  42.088] MCU write d2 {"audiobal":8} -> 1
+[  42.691] EV[W.sound] audiobal: كتابة 8 rc=1 قراءة=8 ✓
+[  42.692] MCU write d2 {"audiobal":7} -> 1
+[  43.203] MCU write d2 {"audiofade":8} -> 1
+[  43.806] EV[W.sound] audiofade: كتابة 8 rc=1 قراءة=8 ✓
+[  43.807] MCU write d2 {"audiofade":7} -> 1
+[  44.310] RESULT W.sound = VERIFIED | ناجح 2 · فاشل 0 · غير موجود 0
+[  44.314] MCU write d2 {"SYS_GPSVOL":9} -> 1
+[  44.917] EV[W.vols] SYS_GPSVOL: كتابة 9 rc=1 قراءة=9 ✓
+[  44.917] MCU write d2 {"SYS_GPSVOL":10} -> 1
+[  45.425] MCU write d2 {"SYS_TTSVOL":1} -> 1
+[  46.028] EV[W.vols] SYS_TTSVOL: كتابة 1 rc=1 قراءة=1 ✓
+[  46.028] MCU write d2 {"SYS_TTSVOL":0} -> 1
+[  46.537] MCU write d2 {"SYS_BTVOL":11} -> 1
+[  47.141] EV[W.vols] SYS_BTVOL: كتابة 11 rc=1 قراءة=11 ✓
+[  47.143] MCU write d2 {"SYS_BTVOL":12} -> 1
+[  47.647] RESULT W.vols = VERIFIED | ناجح 3 · فاشل 0 · غير موجود 0
+[  49.158] EV[W.bright] screen_brightness: أصل=230 كتابة-نفس=true/230 كتابة-جديد(190)=true/190 بعد الاسترجاع=230
+[  49.158] RESULT W.bright = VERIFIED | الكتابة والاسترجاع ناجحان
+[  49.159] RESULT W.navimix = NOT_AVAILABLE | navi_mix_value غير موجود
+[  49.160] 
+[  49.160] ===== 13. إعادة ربط CAN =====
+[  49.966] CanService: bindService=true
+[  49.968] CAN registerCallback OK
+[  49.981] EV[SVC.rebind] after rebind: connected=true signals=159 canAlive=true
+[  49.982] RESULT SVC.rebind = VERIFIED | أُعيد الربط وعادت البيانات
+[  49.982] 
+[  49.982] ===== انتهى الفحص الآلي =====
+[  67.652] 
+[  67.653] ===== اختبار موجَّه: الجولة الكاملة =====
+[  67.653] STEP العدّاد الكلي
+[  69.519] BCAST android.net.conn.CONNECTIVITY_CHANGE networkInfo=[type: WIFI[], state: CONNECTED/CONNECTE… networkType=1 inetCondition=0 extraInfo="POCO X5 Pro 5G"
+[  75.088] CAN-CHG AmbientTemp 104 -> 106
+[  77.943] RESULT V.odo = VERIFIED | يطابق عدّاد السيارة: العداد الكلي المحسوب من CAN: 35179 كم (35179735 م)
+[  78.203] STEP ضغط الإطارات
+[  78.205] EV[V.tpms] جاهزية العجلات حسب cfg/loc/err فقط (لا شرط تغيّر): 4/4
+[  86.064] RESULT V.tpms = VERIFIED | تطابق الشاشة الأصلية: FL: 2.2 بار  15°C  (خام 88)
+[  86.297] STEP افتح غطاء المحرك
+[  95.276] CAN-CHG Driver_Seat_Belt_Switch_Status 0 -> 1
+[  95.310] CAN-CHG Driver_seatbelt_lock_recognition 0 -> 1
+[  97.452] STEP افتح غطاء المحرك
+[ 100.991] CAN-CHG Door_Lock_Output__Status 0 -> 2
+[ 101.096] CAN-CHG Master_Lock_Switch_Status 0 -> 1
+[ 101.222] CAN-CHG FLH_Actuator_Switch_Status 0 -> 1
+[ 101.222] CAN-CHG Master_Lock_Switch_Status 1 -> 0
+[ 101.256] CAN-CHG Door_Lock_Output__Status 2 -> 0
+[ 102.316] STEP افتح غطاء المحرك
+[ 104.215] BCAST android.intent.action.TIME_SET 
+[ 123.854] STEP افتح غطاء المحرك
+[ 126.124] CAN-CHG Front_LH_Door_Switch_Status 1 -> 0
+[ 126.196] CAN-CHG Roof_Lamp_Status 0 -> 1
+[ 126.342] CAN-CHG Roof_Lamp_Status 1 -> 0
+[ 126.479] CAN-CHG Roof_Lamp_Status 0 -> 1
+[ 126.725] CAN-CHG Roof_Lamp_Status 1 -> 0
+[ 126.786] CAN-CHG Roof_Lamp_Status 0 -> 1
+[ 150.953] STEP افتح غطاء المحرك
+[ 152.671] STEP أغلق غطاء المحرك
+[ 156.557] STEP تلخيص الكبوت
+[ 156.558] RESULT V.bonnet = NOT_AVAILABLE | لم يتغيّر أبداً — الحساس غير موصول
+[ 156.988] STEP تأكيد الكبوت
+[ 162.990] RESULT V.bonnet = NOT_AVAILABLE | فُتح الكبوت فعلاً ولم تتغيّر الإشارة: الحساس غير موصول بهذه السيارة (تُسقط الميزة)
+[ 163.227] STEP افتح الصندوق
+[ 173.036] CAN-CHG Trunk_Output__Status 0 -> 1
+[ 173.055] CAN-CHG Trunk_Output__Status 1 -> 0
+[ 173.259] CAN-CHG PKE_RKE_LuggageUnlockSignal 0 -> 1
+[ 173.283] CAN-CHG Trunk_Output__Status 0 -> 1
+[ 173.472] CAN-CHG Trunk_Lid_Switch_Status 1 -> 0
+[ 173.544] CAN-CHG PKE_RKE_LuggageUnlockSignal 1 -> 0
+[ 173.566] CAN-CHG Trunk_Output__Status 1 -> 0
+[ 173.653] EV[V.trunk] افتح الصندوق: Trunk_Lid_Switch_Status 1>0
+[ 173.881] STEP أغلق الصندوق
+[ 180.026] CAN-CHG Trunk_Output__Status 0 -> 1
+[ 180.070] CAN-CHG Trunk_Output__Status 1 -> 0
+[ 180.258] CAN-CHG PKE_RKE_LuggageUnlockSignal 0 -> 1
+[ 180.279] CAN-CHG Trunk_Output__Status 0 -> 1
+[ 180.443] CAN-CHG Trunk_Lid_Switch_Status 0 -> 1
+[ 180.503] EV[V.trunk] أغلق الصندوق: Trunk_Lid_Switch_Status 0>1
+[ 180.520] CAN-CHG Trunk_Output__Status 1 -> 0
+[ 180.662] CAN-CHG Trunk_Lid_Switch_Status 1 -> 0
+[ 180.662] CAN-CHG PKE_RKE_LuggageUnlockSignal 1 -> 0
+[ 180.736] STEP تلخيص الصندوق
+[ 180.737] RESULT V.trunk = VERIFIED | الحساس يعمل؛ الأولى (فتح): افتح الصندوق: Trunk_Lid_Switch_Status 1>0
+[ 181.179] STEP اقفل السيارة
+[ 181.736] CAN-CHG Trunk_Lid_Switch_Status 0 -> 1
+[ 186.747] CAN-CHG Front_LH_Door_Switch_Status 0 -> 1
+[ 186.855] CAN-CHG KeyPositionStatus 0 -> 1
+[ 186.881] CAN-CHG Roof_Lamp_Status 1 -> 0
+[ 187.051] CAN-CHG Roof_Lamp_Status 0 -> 1
+[ 187.316] CAN-CHG Roof_Lamp_Status 1 -> 0
+[ 194.108] CAN-CHG Door_Lock_Output__Status 0 -> 1
+[ 194.141] CAN-CHG Master_Lock_Switch_Status 0 -> 1
+[ 194.212] CAN-CHG Door_Lock_Output__Status 1 -> 0
+[ 194.258] CAN-CHG Door_Lock_Output__Status 0 -> 1
+[ 194.346] CAN-CHG Door_Lock_Output__Status 1 -> 0
+[ 194.537] CAN-CHG FLH_Actuator_Switch_Status 1 -> 0
+[ 194.537] CAN-CHG Master_Lock_Switch_Status 1 -> 0
+[ 199.243] EV[V.lock] قفل: نبضات=[Door_Lock_Output__Status(0>1), Door_Lock_Output__Status(1>0), FLH_Actuator_Switch_Status(1>0), Master_Lock_Switch_Status(0>1), Master_Lock_Switch_Status(1>0)] | تغيّر ثابت بعد 5 ث=[FLH_Actuator_Switch_Status 1→0]
+[ 199.470] STEP افتح القفل
+[ 201.427] CAN-CHG KeyPositionStatus 1 -> 0
+[ 206.969] CAN-CHG Door_Lock_Output__Status 0 -> 2
+[ 207.068] CAN-CHG Master_Lock_Switch_Status 0 -> 1
+[ 207.178] CAN-CHG Door_Lock_Output__Status 2 -> 0
+[ 207.279] CAN-CHG FLH_Actuator_Switch_Status 0 -> 1
+[ 207.280] CAN-CHG Master_Lock_Switch_Status 1 -> 0
+[ 212.106] EV[V.lock] فتح: نبضات=[Door_Lock_Output__Status(0>2), Door_Lock_Output__Status(2>0), FLH_Actuator_Switch_Status(0>1), Master_Lock_Switch_Status(0>1), Master_Lock_Switch_Status(1>0)] | تغيّر ثابت بعد 5 ث=[FLH_Actuator_Switch_Status 0→1]
+[ 212.332] STEP تلخيص القفل
+[ 212.333] RESULT V.lock = VERIFIED | توجد إشارة ثابتة تتغيّر مع القفل والفتح (انظر الدليل)
+[ 248.066] CAN-CHG Brake_Lamp_Status 0 -> 1
+[ 248.163] CAN-CHG Brake_Lamp_Status 1 -> 0
+[ 248.261] CAN-CHG BrakePedalStatus 0 -> 1
+[ 248.284] CAN-CHG Brake_Lamp_Status 0 -> 1
+[ 248.389] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[ 248.532] STEP R — الخلفي
+[ 254.352] CAN-CHG Transmission_EOL_Status 39 -> 43
+[ 254.353] CAN-CHG Shifter_Lever_Signals 9 -> 10
+[ 254.392] CAN-CHG Transmission_EOL_Status 43 -> 39
+[ 254.393] CAN-CHG Shifter_Lever_Signals 10 -> 9
+[ 254.414] CAN-CHG Reversing_Lamp_Status 0 -> 1
+[ 254.497] CAN-CHG Transmission_EOL_Status 39 -> 43
+[ 254.498] CAN-CHG Shifter_Lever_Signals 9 -> 10
+[ 254.550] EV[V.gear] R — الخلفي: القيمة 10 (R) ✓
+[ 254.792] STEP N — الحياد
+[ 254.800] EVENT logic: onBackStateChanged | true | null
+[ 254.803] EVENT state: back = 1
+[ 261.073] CAN-CHG Transmission_EOL_Status 43 -> 39
+[ 261.074] CAN-CHG Shifter_Lever_Signals 10 -> 9
+[ 261.131] EVENT logic: onBackStateChanged | false | null
+[ 261.148] EVENT state: back = 0
+[ 261.190] CAN-CHG Reversing_Lamp_Status 1 -> 0
+[ 264.175] CAN-CHG Transmission_EOL_Status 39 -> 47
+[ 264.175] CAN-CHG Shifter_Lever_Signals 9 -> 11
+[ 264.233] EV[V.gear] N — الحياد: القيمة 11 (N) ✓
+[ 264.461] STEP D — القيادة
+[ 266.993] CAN-CHG Transmission_EOL_Status 47 -> 51
+[ 266.993] CAN-CHG Shifter_Lever_Signals 11 -> 12
+[ 267.070] EV[V.gear] D — القيادة: القيمة 12 (D) ✓
+[ 267.296] STEP P — الوقوف
+[ 271.095] CAN-CHG Transmission_EOL_Status 51 -> 55
+[ 271.096] CAN-CHG Shifter_Lever_Signals 12 -> 13
+[ 274.663] CAN-CHG Transmission_EOL_Status 55 -> 51
+[ 274.663] CAN-CHG Shifter_Lever_Signals 13 -> 12
+[ 274.729] CAN-CHG Transmission_EOL_Status 51 -> 55
+[ 274.729] CAN-CHG Shifter_Lever_Signals 12 -> 13
+[ 274.806] CAN-CHG Transmission_EOL_Status 55 -> 51
+[ 274.806] CAN-CHG Shifter_Lever_Signals 13 -> 12
+[ 275.150] CAN-CHG Transmission_EOL_Status 51 -> 43
+[ 275.150] CAN-CHG Shifter_Lever_Signals 12 -> 10
+[ 275.213] CAN-CHG Transmission_EOL_Status 43 -> 47
+[ 275.214] CAN-CHG Shifter_Lever_Signals 10 -> 11
+[ 275.234] CAN-CHG Reversing_Lamp_Status 0 -> 1
+[ 275.266] CAN-CHG Transmission_EOL_Status 47 -> 39
+[ 275.267] CAN-CHG Shifter_Lever_Signals 11 -> 9
+[ 275.267] CAN-CHG Reversing_Lamp_Status 1 -> 0
+[ 275.318] CAN-CHG Transmission_EOL_Status 39 -> 43
+[ 275.318] CAN-CHG Shifter_Lever_Signals 9 -> 10
+[ 275.339] CAN-CHG Reversing_Lamp_Status 0 -> 1
+[ 275.449] CAN-CHG Transmission_EOL_Status 43 -> 39
+[ 275.450] CAN-CHG Shifter_Lever_Signals 10 -> 9
+[ 275.450] CAN-CHG Reversing_Lamp_Status 1 -> 0
+[ 275.503] CAN-CHG Reversing_Lamp_Status 0 -> 1
+[ 275.519] EV[V.gear] P — الوقوف: القيمة 9 (P) ✓
+[ 275.527] CAN-CHG Reversing_Lamp_Status 1 -> 0
+[ 275.749] STEP تلخيص الغيار
+[ 275.749] RESULT V.gear = VERIFIED | 4/4 قيمة ثُبّتت بخطوة معنونة (R=10 N=11 D=12 P=9)
+[ 276.175] STEP جهّز السيارة
+[ 290.099] EVENT logic: onAccStateChanged | false | null
+[ 290.111] EVENT state: acc = 0
+[ 290.159] CAN-CHG Rear_Wiper_Output_Status 0 -> 2
+[ 290.160] CAN-CHG Isolator_Relay__Status 1 -> 0
+[ 290.160] CAN-CHG Start_Stop_Green_LED_Output_Status 1 -> 0
+[ 290.162] CAN-CHG Daylight_Status 1 -> 0
+[ 290.166] CAN-CHG Roof_Lamp_Status 0 -> 1
+[ 290.217] CAN-CHG FLTyrePressureValue 88 -> 94
+[ 290.217] CAN-CHG FRTyrePressureValue 88 -> 94
+[ 290.218] CAN-CHG RLtyreTemperatureValue 55 -> 65
+[ 290.218] CAN-CHG RRTyreTemperatureValue 55 -> 65
+[ 290.219] CAN-CHG FLTyreTemperatureValue 55 -> 65
+[ 290.219] CAN-CHG FRTyreTemperatureValue 56 -> 65
+[ 290.219] CAN-CHG RRTyrePressureValue 87 -> 94
+[ 290.220] CAN-CHG RLTyrePressureValue 91 -> 94
+[ 290.277] CAN-CHG Roof_Lamp_Status 1 -> 0
+[ 290.366] CAN-CHG Roof_Lamp_Status 0 -> 1
+[ 290.426] CAN-CHG IG1RelaySt 1 -> 0
+[ 290.427] CAN-CHG IG2RelaySt 1 -> 0
+[ 290.427] CAN-CHG Start_Switch_Status 2 -> 0
+[ 290.427] CAN-CHG Anti_theft_status_indication 0 -> 2
+[ 290.427] CAN-CHG KeyPositionStatus 0 -> 1
+[ 290.428] CAN-CHG ACCRelaySt 1 -> 0
+[ 290.428] CAN-CHG PowerDistributionStatus 2 -> 0
+[ 290.529] CAN-CHG Roof_Lamp_Status 1 -> 0
+[ 290.644] CAN-CHG Roof_Lamp_Status 0 -> 1
+[ 290.779] EVENT logic: onAccStateChanged | true | null
+[ 290.798] EVENT state: acc = 1
+[ 290.886] CAN-CHG ACCRelaySt 0 -> 1
+[ 290.887] CAN-CHG PowerDistributionStatus 0 -> 1
+[ 290.984] CAN-CHG IG1RelaySt 0 -> 1
+[ 290.985] CAN-CHG IG2RelaySt 0 -> 1
+[ 290.985] CAN-CHG Start_Switch_Status 0 -> 1
+[ 290.985] CAN-CHG PowerDistributionStatus 1 -> 2
+[ 291.034] CAN-CHG IG1RelaySt 1 -> 0
+[ 291.035] CAN-CHG IG2RelaySt 1 -> 0
+[ 291.036] CAN-CHG PowerDistributionStatus 2 -> 1
+[ 291.125] CAN-CHG Start_Switch_Status 1 -> 2
+[ 291.194] CAN-CHG IG1RelaySt 0 -> 1
+[ 291.194] CAN-CHG IG2RelaySt 0 -> 1
+[ 291.194] CAN-CHG Start_Switch_Status 2 -> 1
+[ 291.195] CAN-CHG PowerDistributionStatus 1 -> 2
+[ 291.233] CAN-CHG Rear_Wiper_Output_Status 2 -> 0
+[ 291.234] CAN-CHG Isolator_Relay__Status 0 -> 1
+[ 291.262] CAN-CHG Start_Switch_Status 1 -> 2
+[ 291.360] CAN-CHG Roof_Lamp_Status 1 -> 0
+[ 291.387] CAN-CHG Transmission_Warning_Lamp 0 -> 1
+[ 291.435] CAN-CHG Passenger_airbag_cut_off_status 0 -> 1
+[ 291.435] CAN-CHG Error_flag_of_the_airbag_ECU 0 -> 1
+[ 291.435] CAN-CHG Roof_Lamp_Status 0 -> 1
+[ 291.457] CAN-CHG Roof_Lamp_Status 1 -> 0
+[ 291.680] CAN-CHG Roof_Lamp_Status 0 -> 1
+[ 291.745] CAN-CHG Roof_Lamp_Status 1 -> 0
+[ 291.918] EVENT logic: onAccStateChanged | false | null
+[ 291.942] EVENT state: acc = 0
+[ 291.982] CAN-CHG ACCRelaySt 1 -> 0
+[ 291.982] CAN-CHG PowerDistributionStatus 2 -> 3
+[ 292.042] CAN-CHG Start_Stop_Green_LED_Output_Status 0 -> 1
+[ 292.043] CAN-CHG Daylight_Status 0 -> 1
+[ 292.084] CAN-CHG ACCRelaySt 0 -> 1
+[ 292.084] CAN-CHG PowerDistributionStatus 3 -> 2
+[ 292.124] CAN-CHG Start_Stop_Green_LED_Output_Status 1 -> 0
+[ 292.124] CAN-CHG Daylight_Status 1 -> 0
+[ 292.197] CAN-CHG ACCRelaySt 1 -> 0
+[ 292.198] CAN-CHG PowerDistributionStatus 2 -> 3
+[ 292.241] CAN-CHG StartRelaySt 0 -> 1
+[ 292.262] CAN-CHG Start_Stop_Green_LED_Output_Status 0 -> 1
+[ 292.262] CAN-CHG Daylight_Status 0 -> 1
+[ 292.457] CAN-CHG Start_Switch_Status 2 -> 3
+[ 292.772] EVENT logic: onAccStateChanged | true | null
+[ 292.783] EVENT state: acc = 1
+[ 292.874] CAN-CHG Anti_theft_status_indication 2 -> 0
+[ 292.874] CAN-CHG ACCRelaySt 0 -> 1
+[ 292.874] CAN-CHG StartRelaySt 1 -> 0
+[ 292.875] CAN-CHG PowerDistributionStatus 3 -> 2
+[ 293.260] CAN-CHG Start_Switch_Status 3 -> 2
+[ 293.304] CAN-CHG Transmission_Warning_Lamp 1 -> 0
+[ 293.336] CAN-CHG IGSwitchSteerlockStatus 1 -> 3
+[ 293.450] CAN-CHG IGSwitchSteerlockStatus 3 -> 1
+[ 293.572] CAN-CHG IGSwitchSteerlockStatus 1 -> 3
+[ 293.700] CAN-CHG IGSwitchSteerlockStatus 3 -> 1
+[ 295.484] CAN-CHG Transmission_EOL_Status 39 -> 43
+[ 295.484] CAN-CHG Shifter_Lever_Signals 9 -> 10
+[ 295.592] CAN-CHG Transmission_EOL_Status 43 -> 47
+[ 295.593] CAN-CHG Shifter_Lever_Signals 10 -> 11
+[ 295.736] CAN-CHG KeyPositionStatus 1 -> 0
+[ 295.800] CAN-CHG Transmission_EOL_Status 47 -> 51
+[ 295.800] CAN-CHG Shifter_Lever_Signals 11 -> 12
+[ 296.619] STEP D
+[ 297.244] CAN-CHG Passenger_airbag_cut_off_status 1 -> 0
+[ 297.244] CAN-CHG Error_flag_of_the_airbag_ECU 1 -> 0
+[ 305.572] CAN-CHG Transmission_EOL_Status 51 -> 47
+[ 305.573] CAN-CHG Shifter_Lever_Signals 12 -> 11
+[ 307.578] CAN-CHG Transmission_EOL_Status 47 -> 51
+[ 307.579] CAN-CHG Shifter_Lever_Signals 11 -> 12
+[ 307.874] STEP ادخل الوضع اليدوي (M)
+[ 311.290] CAN-CHG Transmission_EOL_Status 51 -> 55
+[ 311.290] CAN-CHG Shifter_Lever_Signals 12 -> 13
+[ 311.483] EV[V.manual] دخول M: القيمة 13
+[ 311.711] STEP اضغط + (رفع)
+[ 314.169] CAN-CHG Transmission_EOL_Status 55 -> 11
+[ 314.170] CAN-CHG Shifter_Lever_Signals 13 -> 2
+[ 314.319] EV[V.manual] + #1: 13>2  (M → M2)
+[ 314.545] STEP اضغط + مرة ثانية
+[ 339.613] STEP timeout: اضغط + مرة ثانية
+[ 339.614] EV[V.manual] + #2: لا تغيّر في الإشارة خلال المهلة
+[ 346.899] STEP اضغط − (خفض)
+[ 349.589] CAN-CHG Transmission_EOL_Status 11 -> 7
+[ 349.589] CAN-CHG Shifter_Lever_Signals 2 -> 1
+[ 349.706] EV[V.manual] - #1: 2>1  (M2 → M1)
+[ 349.935] STEP اضغط − مرة ثانية
+[ 356.455] STEP ارجع إلى D
+[ 358.711] CAN-CHG Transmission_EOL_Status 7 -> 51
+[ 358.711] CAN-CHG Shifter_Lever_Signals 1 -> 12
+[ 359.090] STEP تلخيص التعشيق اليدوي
+[ 359.091] RESULT V.manual = VERIFIED | M=13، رُصدت 2 تغيّرات من أصل 4 ضغطات (انظر الدليل)
+[ 359.519] STEP تجهيز المراقبة
+[ 359.961] STEP زر المقود: رفع الصوت (+)
+[ 367.432] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[ 367.439] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[ 367.442] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[ 367.446] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[ 367.451] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=3 flags=1 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[ 367.455] EVENT state: volume = 8
+[ 368.591] EV[K.pass] رفع الصوت (+) →  broker.volume=8
+[ 368.822] STEP زر المقود: خفض الصوت (−) — يعيد المستوى السابق
+[ 371.018] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=7 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[ 371.021] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=7 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[ 371.025] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=7 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[ 371.038] EVENT state: volume = 7
+[ 371.059] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=7 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[ 372.237] EV[K.pass] خفض الصوت (−) — يعيد المستوى السابق →  broker.volume=7
+[ 372.467] STEP زر المقود: التالي ›
+[ 379.166] EVENT logic: onMediaButtonPressed | 88 | 4099
+[ 379.175] KEY-EVENT code=88 (KEYCODE_MEDIA_PREVIOUS) dev=Virtual src=0x101 scan=0
+[ 379.181] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)
+[ 379.195] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)
+[ 380.293] EV[K.pass] التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…
+[ 380.523] STEP زر المقود: السابق ‹
+[ 381.921] KEY-EVENT code=87 (KEYCODE_MEDIA_NEXT) dev=Virtual src=0x101 scan=0
+[ 381.921] EVENT logic: onMediaButtonPressed | 87 | 4099
+[ 381.923] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)
+[ 381.952] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)
+[ 382.933] EV[K.pass] السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…
+[ 383.171] STEP زر المقود: تشغيل/إيقاف مؤقت
+[ 389.375] EV[K.pass] تشغيل/إيقاف مؤقت → تُخطّي
+[ 389.377] STEP زر المقود: زر ثانوي (إن وُجد: ▲ ▼ OK قائمة)
+[ 397.482] CAN-CHG Transmission_EOL_Status 51 -> 47
+[ 397.482] CAN-CHG Shifter_Lever_Signals 12 -> 11
+[ 397.590] CAN-CHG Transmission_EOL_Status 47 -> 43
+[ 397.590] CAN-CHG Shifter_Lever_Signals 11 -> 10
+[ 397.632] CAN-CHG Transmission_EOL_Status 43 -> 39
+[ 397.633] CAN-CHG Shifter_Lever_Signals 10 -> 9
+[ 399.538] CAN-CHG BrakePedalStatus 1 -> 0
+[ 399.580] CAN-CHG BrakePedalStatus 0 -> 1
+[ 399.625] CAN-CHG Brake_Lamp_Status 1 -> 0
+[ 399.690] CAN-CHG Brake_Lamp_Status 0 -> 1
+[ 399.749] CAN-CHG BrakePedalStatus 1 -> 0
+[ 399.770] CAN-CHG Brake_Lamp_Status 1 -> 0
+[ 400.085] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[ 406.132] EV[K.pass] زر ثانوي (إن وُجد: ▲ ▼ OK قائمة) → تُخطّي
+[ 406.132] STEP تلخيص
+[ 406.134] RESULT K.pass = VERIFIED | القنوات السلبية: وصل للتطبيق 2 · عبر حدث الصوت فقط 2 · لم يصل 0 · متخطّى 2
+[ 406.561] STEP تفعيل جلسة وسائط مؤقتة
+[ 406.586] MediaSession failed: java.lang.RuntimeException: Can't create handler inside thread that has not called Looper.prepare()
+[ 406.587] EV[K.mscs] MediaSession active=false
+[ 407.017] STEP زر المقود: التالي ›
+[ 411.417] KEY-EVENT code=88 (KEYCODE_MEDIA_PREVIOUS) dev=Virtual src=0x101 scan=0
+[ 411.417] EVENT logic: onMediaButtonPressed | 88 | 4099
+[ 411.419] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)
+[ 411.429] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)
+[ 412.436] EV[K.mscs] التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…
+[ 412.665] STEP زر المقود: السابق ‹
+[ 414.070] EVENT logic: onMediaButtonPressed | 87 | 4099
+[ 414.072] KEY-EVENT code=87 (KEYCODE_MEDIA_NEXT) dev=Virtual src=0x101 scan=0
+[ 414.083] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)
+[ 414.093] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)
+[ 415.274] EV[K.mscs] السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…
+[ 415.501] STEP زر المقود: تشغيل/إيقاف مؤقت
+[ 420.013] EV[K.mscs] تشغيل/إيقاف مؤقت → تُخطّي
+[ 420.014] STEP إنهاء الجلسة وتلخيص
+[ 420.014] RESULT K.mscs = NOT_WORKING | لم تصل أي ضغطة عبر MediaSession/MEDIA_BUTTON
+[ 420.451] STEP إرسال الصفارة
+[ 420.457] KEY-BCAST com.zhonghong.android.key data=4608
+[ 420.458] EV[S.beep] أُرسل com.zhonghong.android.key data=4608
+[ 420.891] STEP الصفارة
+[ 423.991] RESULT S.beep = VERIFIED | بث الصفارة يعمل
+[ 424.223] STEP إطفاء الشاشة (تجريبي)
+[ 428.762] STEP إرسال إطفاء الشاشة
+[ 429.564] BCAST com.zhonghong.logic.close_screen 
+[ 429.565] EV[S.screenoff] أُرسل com.zhonghong.logic.close_screen
+[ 432.994] STEP هل انطفأت الشاشة؟
+[ 435.517] RESULT S.screenoff = VERIFIED | الإطفاء يعمل والإيقاظ باللمس يعمل
+[ 435.762] STEP الأساس
+[ 448.214] STEP لقطة الحالة
+[ 448.219] EV[BT.state] أثناء تشغيل موسيقى الهاتف: source=4099 third=4096 focus=1 bt_connected=true key_bt=2 btcall=<unset> brokerBt=1
+[ 448.223] EV[BT.state] أثناء تشغيل موسيقى الهاتف: MCU_SOURCE=15 SYS_MUTE=false
+[ 448.224] RESULT BT.state = VERIFIED | الهاتف مربوط؛ اللقطة في الدليل
+[ 448.655] STEP مراقبة بيانات الأغنية
+[ 457.913] EVENT logic: onSourceChanged | 2 | 4099
+[ 457.918] EVENT logic: onFoucsStateChanged | 1 | 2
+[ 459.518] EVENT logic: onSourceChanged | 3 | 2
+[ 459.526] EVENT logic: onFoucsStateChanged | 1 | 3
+[ 509.005] STEP timeout: مراقبة بيانات الأغنية
+[ 509.005] RESULT BT.meta = NOT_WORKING | لا مصدر لاسم الأغنية متاح للتطبيق (provider/Settings/بث/EasyConnected كلها صامتة)
+[ 510.625] STEP تجربة: AudioManager (تشغيل/إيقاف)
+[ 510.628] EV[BT.ctl.am] أُرسل PLAY_PAUSE عبر AudioManager.dispatchMediaKeyEvent
+[ 510.640] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=85,act=0)
+[ 510.649] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=85,act=1)
+[ 511.074] STEP هل تغيّرت حالة موسيقى الهاتف؟
+[ 519.427] EV[BT.ctl.am] المستخدم: تغيّرت
+[ 519.428] RESULT BT.ctl.am = VERIFIED | AudioManager يتحكم بموسيقى الهاتف
+[ 519.450] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=85,act=0)
+[ 519.470] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=85,act=1)
+[ 519.665] STEP تجربة: MEDIA_BUTTON إلى مستقبلات البلوتوث
+[ 519.666] RESULT BT.ctl.mb = NOT_AVAILABLE | لا مستقبل MEDIA_BUTTON في تطبيق البلوتوث (المسار غير موجود)
+[ 520.199] STEP هل استجابت موسيقى الهاتف للبث؟
+[ 527.723] STEP مصافحة A2DP (تجريبي)
+[ 544.697] STEP إرسال المصافحة
+[ 544.701] EV[BT.ctl.acq] قبل: source=3 third=4096 focus=1 bt_connected=true key_bt=2 btcall=<unset> brokerBt=1
+[ 544.704] EV[BT.ctl.acq] قبل: MCU_SOURCE=13 SYS_MUTE=false
+[ 547.213] EV[BT.ctl.acq] بعد: source=3 third=4096 focus=1 bt_connected=true key_bt=2 btcall=<unset> brokerBt=1
+[ 547.217] EV[BT.ctl.acq] بعد: MCU_SOURCE=13 SYS_MUTE=false
+[ 547.217] RESULT BT.ctl.acq = VERIFIED | المصدر كان 3 أصلاً (الحالة التي يتخطّى فيها الكود تسجيل المستمع)
+[ 547.646] STEP زر المقود: التالي ›
+[ 550.813] EVENT logic: onMediaButtonPressed | 88 | 3
+[ 550.816] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)
+[ 550.829] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)
+[ 551.858] EV[K.src] التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], logic.media[88|3]]
+[ 552.103] STEP زر المقود: السابق ‹
+[ 558.682] EVENT logic: onMediaButtonPressed | 87 | 3
+[ 558.684] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)
+[ 558.694] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)
+[ 559.727] EV[K.src] السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], logic.media[87|3]]
+[ 559.975] STEP زر المقود: تشغيل/إيقاف مؤقت
+[ 562.537] EV[K.src] تشغيل/إيقاف مؤقت → تُخطّي
+[ 562.537] STEP هل تحكّم المقود بموسيقى الهاتف؟
+[ 567.213] EV[BT.ctl.acq] المستخدم: أزرار المقود حرّكت موسيقى الهاتف بعد المصافحة
+[ 567.213] RESULT K.src = VERIFIED | بعد مصافحة A2DP: المقود يتحكم بموسيقى الهاتف
+[ 567.214] RESULT BT.ctl.acq = VERIFIED | المصافحة تفعّل تحكم المقود بموسيقى الهاتف
+[ 567.452] STEP موافقة (مصدر الصوت)
+[ 578.484] STEP أخذ المصدر
+[ 578.487] EV[W.src] قبل: source=3 third=4096 focus=1
+[ 578.491] Logic setCmd(setSourceId,15) sent
+[ 578.499] EVENT logic: onSourceChanged | 15 | 3
+[ 578.499] EVENT logic: onFoucsStateChanged | 1 | 15
+[ 580.293] EV[W.src] بعد setSourceId(15): source=15 third=4096 hasFocus15=true
+[ 580.293] RESULT W.src = VERIFIED | Logic قبل setSourceId من تطبيق عادي
+[ 580.734] STEP زر المقود: التالي ›
+[ 587.321] EVENT logic: onMediaButtonPressed | 88 | 15
+[ 587.323] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)
+[ 587.338] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)
+[ 588.355] EV[K.src] التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], logic.media[88|15]]
+[ 588.584] STEP زر المقود: السابق ‹
+[ 590.336] EVENT logic: onMediaButtonPressed | 87 | 15
+[ 590.339] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)
+[ 590.349] KEY-BCAST android.intent.action.MEDIA_BUTTON android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)
+[ 591.396] EV[K.src] السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], logic.media[87|15]]
+[ 591.628] STEP زر المقود: تشغيل/إيقاف مؤقت
+[ 594.754] EV[K.src] تشغيل/إيقاف مؤقت → تُخطّي
+[ 594.755] STEP إعادة المصدر وتلخيص
+[ 594.763] Logic setCmd(releaseSourceId,15) sent
+[ 594.782] EVENT logic: onSourceChanged | 3 | 4097
+[ 594.783] EVENT logic: onFoucsStateChanged | 1 | 3
+[ 596.265] EV[W.src] بعد releaseSourceId(15): source=3 (عاد كما كان)
+[ 596.266] RESULT K.src = VERIFIED | بعد الاستحواذ على المصدر: وصل للتطبيق 2 · عبر حدث الصوت فقط 0 · لم يصل 0 · متخطّى 1
+[ 596.266] RESULT K.src = VERIFIED | Logic domain-2 سلّم 2 ضغطات للتطبيق
+[ 596.694] STEP ابدأ المكالمة
+[ 636.410] STEP الرنين
+[ 652.339] EVENT state: btPhoneState = 0
+[ 652.359] EVENT state: btPhoneState = 2
+[ 652.442] EVENT logic: receiverFoucsStateChanged | -2 | 3
+[ 652.450] EVENT logic: onThirdSourceChanged | 13 | 3
+[ 654.383] EVENT state: btPhoneState = 0
+[ 654.401] EVENT state: btPhoneState = 2
+[ 659.063] EVENT state: btPhoneState = 7
+[ 659.076] EVENT state: btPhoneState = 3
+[ 659.173] EVENT logic: receiverFoucsStateChanged | 1 | 3
+[ 659.177] EVENT logic: onThirdSourceChanged | 4096 | 3
+[ 661.252] STEP الرد
+[ 683.411] EVENT state: btPhoneState = 0
+[ 683.437] EVENT state: btPhoneState = 2
+[ 683.503] EVENT logic: receiverFoucsStateChanged | -2 | 3
+[ 683.508] EVENT logic: onThirdSourceChanged | 13 | 3
+[ 685.345] EVENT state: btPhoneState = 0
+[ 685.359] EVENT state: btPhoneState = 2
+[ 696.608] EVENT state: btPhoneState = 7
+[ 696.631] EVENT state: btPhoneState = 3
+[ 696.714] EVENT logic: receiverFoucsStateChanged | 1 | 3
+[ 696.719] EVENT logic: onThirdSourceChanged | 4096 | 3
+[ 698.325] STEP الإنهاء
+[ 742.588] STEP تلخيص المكالمة
+[ 742.589] EV[BT.call] قبل الرنين: 0@16.1s 2@16.1s 0@18.2s 2@18.2s 7@22.8s 3@22.9s  | sys.btcall=<unset> brokerInCall=0
+[ 742.590] EV[BT.call] من الرنين إلى الرد: 0@47.2s 2@47.2s 0@49.1s 2@49.1s 7@60.4s 3@60.4s  | sys.btcall=false brokerInCall=0
+[ 742.590] EV[BT.call] من الرد إلى الإنهاء: (لا أحداث)  | sys.btcall=false brokerInCall=0
+[ 742.592] EV[BT.call] بعد الإنهاء: 0@16.1s 2@16.1s 0@18.2s 2@18.2s 7@22.8s 3@22.9s 0@47.2s 2@47.2s 0@49.1s 2@49.1s 7@60.4s 3@60.4s  | 
+[ 742.594] RESULT BT.call = VERIFIED | 3/4 مراحل فيها أحداث؛ الجدول بالأزمنة في الدليل (تُعتمد القيم الظاهرة في كل مرحلة)
+[ 743.024] STEP السماح بالمزامنة
+[ 748.824] STEP مزامنة دفتر الهاتف
+[ 809.055] STEP timeout: مزامنة دفتر الهاتف
+[ 809.056] RESULT BT.pb = NOT_WORKING | لم تظهر صفوف جهات اتصال/سجل خلال المهلة (المزوّد يعيد null أو فارغاً)
+[ 820.182] STEP مزامنة دفتر الهاتف
+[ 828.862] STEP لقطة قبل
+[ 828.868] EV[BT.life] قبل الفصل: source=3 third=4096 focus=1 bt_connected=true key_bt=2 btcall=false brokerBt=1
+[ 828.872] EV[BT.life] قبل الفصل: MCU_SOURCE=13 SYS_MUTE=false
+[ 829.300] STEP افصل البلوتوث
+[ 834.890] CAN-CHG AmbientTemp 106 -> 108
+[ 836.170] STEP لقطة بعد الفصل
+[ 838.674] EV[BT.life] بعد الفصل: source=3 third=4096 focus=1 bt_connected=false key_bt=0 btcall=false brokerBt=0
+[ 838.678] EV[BT.life] بعد الفصل: MCU_SOURCE=13 SYS_MUTE=false
+[ 839.114] STEP أعد الاتصال
+[ 844.873] CAN-CHG AmbientTemp 108 -> 106
+[ 845.652] STEP لقطة بعد الاتصال
+[ 848.656] EV[BT.life] بعد إعادة الاتصال: source=3 third=4096 focus=1 bt_connected=true key_bt=2 btcall=false brokerBt=1
+[ 848.659] EV[BT.life] بعد إعادة الاتصال: MCU_SOURCE=13 SYS_MUTE=false
+[ 849.088] STEP هل الصوت طبيعي؟
+[ 849.884] CAN-CHG AmbientTemp 106 -> 108
+[ 852.320] RESULT BT.life = VERIFIED | الفصل/الوصل لا يترك الصوت مكتوماً (راجع اللقطات)
+[ 852.550] STEP شغّل موسيقى USB
+[ 854.872] CAN-CHG AmbientTemp 108 -> 106
+[ 866.381] EVENT logic: onSourceChanged | 0 | 3
+[ 866.382] EVENT logic: onFoucsStateChanged | 1 | 0
+[ 867.480] EVENT logic: onSourceChanged | 1 | 0
+[ 867.482] EVENT logic: onFoucsStateChanged | 1 | 1
+[ 867.499] EVENT usb playState=1
+[ 867.917] STEP اختبار الأوامر آلياً
+[ 867.928] USB cmd 12 sent
+[ 867.939] EV[M.usb.cmd] pause → isPlaying==0 : true
+[ 867.949] USB cmd 11 sent
+[ 867.965] EVENT usb playState=0
+[ 868.037] EVENT usb playState=1
+[ 868.208] EV[M.usb.cmd] play → isPlaying==1 : true
+[ 868.209] USB cmd 10 sent
+[ 868.230] EVENT usb playState=0
+[ 868.462] EV[M.usb.cmd] playPause#1 → 0 : true
+[ 868.469] USB cmd 10 sent
+[ 868.499] EVENT usb playState=1
+[ 868.724] EV[M.usb.cmd] playPause#2 → 1 : true
+[ 868.730] USB cmd 8 sent
+[ 869.499] EV[M.usb.cmd] next → العنوان تغيّر : true
+[ 869.518] USB cmd 9 sent
+[ 869.699] EVENT usb id3 hash=9ce3d3
+[ 870.738] EVENT usb id3 hash=40f9b0
+[ 870.794] EV[M.usb.cmd] prev → العنوان تغيّر : true (عاد للأصلي)
+[ 870.797] RESULT M.usb.cmd = VERIFIED | 6/6 أوامر انعكست فعلياً على الحالة
+[ 871.253] STEP تحويل المصدر
+[ 886.444] EVENT logic: onSourceChanged | 2 | 1
+[ 886.446] EVENT logic: onFoucsStateChanged | 1 | 2
+[ 886.500] EVENT usb playState=0
+[ 887.290] EVENT logic: onSourceChanged | 3 | 2
+[ 887.292] EVENT logic: onFoucsStateChanged | 1 | 3
+[ 889.279] EVENT logic: onSourceChanged | 0 | 3
+[ 889.284] EVENT logic: onFoucsStateChanged | 1 | 0
+[ 894.945] USB cmd 7 sent
+[ 894.969] EVENT logic: onSourceChanged | 1 | 0
+[ 894.970] EVENT logic: onFoucsStateChanged | 1 | 1
+[ 894.989] EVENT usb playState=1
+[ 897.148] EV[M.usb.src] setMusicSource: source قبل=0 بعد=1 isPlaying=1
+[ 897.149] RESULT M.usb.src = VERIFIED | setMusicSource يحوّل المصدر إلى USB
+[ 897.383] STEP شغّل الراديو
+[ 909.043] EVENT logic: onSourceChanged | 2 | 1
+[ 909.044] EVENT logic: onFoucsStateChanged | 1 | 2
+[ 909.080] EVENT usb playState=0
+[ 909.923] EVENT logic: onSourceChanged | 3 | 2
+[ 909.933] EVENT logic: onFoucsStateChanged | 1 | 3
+[ 910.954] EVENT logic: onSourceChanged | 0 | 3
+[ 910.955] EVENT logic: onFoucsStateChanged | 1 | 0
+[ 915.365] EV[M.radio.json] domain1: AF=2 EON=true HAVESIG=false PTY=127 RADIO_AREA=0 RADIO_NAME= RADIO_PLAYSTATE=0 RADIO_SREACH_STATE=false RADIO_TEXT= TA_MODE=false TP=false aps=false freq=<digits> getfreq=<digits> loc=false scan=0 st=true stind=false
+[ 915.366] EV[M.radio.json] wrapper status=ok
+[ 915.366] RESULT M.radio.json = VERIFIED | التردد الحالي (خام) = 10510
+[ 915.592] STEP ضبط التردد
+[ 922.900] STEP اختبار الضبط
+[ 922.902] MCU write d1 {"freq":10520} -> 1
+[ 924.893] CAN-CHG AmbientTemp 106 -> 108
+[ 925.406] EV[M.radio.tune] كتابة 10520 rc=1 قراءة=10520
+[ 925.407] MCU write d1 {"freq":10510} -> 1
+[ 927.909] EV[M.radio.tune] استرجاع 10510 قراءة=10510
+[ 927.910] RESULT M.radio.tune = VERIFIED | الضبط والاسترجاع ناجحان
+[ 928.338] STEP البحث عن محطة
+[ 929.902] CAN-CHG AmbientTemp 108 -> 106
+[ 933.107] STEP اختبار البحث
+[ 933.110] MCU write d4 {"RADIO_SREACH_R":0} -> 1
+[ 934.898] CAN-CHG AmbientTemp 106 -> 108
+[ 938.111] EV[M.radio.seek] seek rc=1 التردد بعده=10550 (قبله 10510)
+[ 938.112] MCU write d1 {"freq":10510} -> 1
+[ 939.912] CAN-CHG AmbientTemp 108 -> 106
+[ 940.614] RESULT M.radio.seek = VERIFIED | البحث يغيّر المحطة وتم الاسترجاع
+[ 941.043] STEP تحذير (مستمع MCU)
+[ 946.908] STEP تسجيل المستمع
+[ 946.909] EV[K.mcu] registDataChangedListener(4) -> 1
+[ 947.336] STEP زر المقود: رفع الصوت (+)
+[ 949.908] CAN-CHG AmbientTemp 106 -> 108
+[ 954.069] EVENT mcu-key d=4 cmd=3 arg=4 payloadInts=[2 0 2 22039] raw=02 00 00 00 00 00 00 00 02 00 00 00 17 56 00 00
+[ 954.085] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[ 954.087] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[ 954.090] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[ 954.093] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[ 954.100] EVENT state: volume = 8
+[ 955.163] EV[K.mcu] رفع الصوت (+) → [mcu.hard[d=4 cmd=3 arg=4 payloadInts=[2 0 2 22039] raw=02 00 00 00 00 00 00 00 …]] broker.volume=8
+[ 955.394] STEP زر المقود: خفض الصوت (−)
+[ 958.113] EVENT mcu-key d=4 cmd=3 arg=4 payloadInts=[2 0 2 22296] raw=02 00 00 00 00 00 00 00 02 00 00 00 18 57 00 00
+[ 958.129] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=7 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[ 958.131] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=7 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[ 958.132] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=7 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[ 958.140] EVENT state: volume = 7
+[ 959.206] EV[K.mcu] خفض الصوت (−) → [mcu.hard[d=4 cmd=3 arg=4 payloadInts=[2 0 2 22296] raw=02 00 00 00 00 00 00 00 …]] broker.volume=7
+[ 959.437] STEP زر المقود: التالي ›
+[ 962.771] EVENT mcu-key d=4 cmd=3 arg=4 payloadInts=[2 0 2 41828] raw=02 00 00 00 00 00 00 00 02 00 00 00 64 A3 00 00
+[ 962.792] EVENT logic: onMediaButtonPressed | 114 | 0
+[ 963.849] EV[K.mcu] التالي › → [logic.media[114|0], mcu.hard[d=4 cmd=3 arg=4 payloadInts=[2 0 2 41828] raw=02 00 00 00 00 00 00 00 …]]
+[ 964.077] STEP زر المقود: السابق ‹
+[ 966.686] EVENT mcu-key d=4 cmd=3 arg=4 payloadInts=[2 0 2 41571] raw=02 00 00 00 00 00 00 00 02 00 00 00 63 A2 00 00
+[ 966.704] EVENT logic: onMediaButtonPressed | 113 | 0
+[ 967.886] EV[K.mcu] السابق ‹ → [logic.media[113|0], mcu.hard[d=4 cmd=3 arg=4 payloadInts=[2 0 2 41571] raw=02 00 00 00 00 00 00 00 …]]
+[ 968.113] STEP زر المقود: MODE / المصدر
+[ 973.033] EVENT mcu-key d=4 cmd=3 arg=4 payloadInts=[2 0 2 19469] raw=02 00 00 00 00 00 00 00 02 00 00 00 0D 4C 00 00
+[ 973.185] EVENT usb playState=1
+[ 973.211] EVENT logic: onSourceChanged | 1 | 0
+[ 973.212] EVENT logic: onFoucsStateChanged | 1 | 1
+[ 974.135] EV[K.mcu] MODE / المصدر → [mcu.hard[d=4 cmd=3 arg=4 payloadInts=[2 0 2 19469] raw=02 00 00 00 00 00 00 00 …]]
+[ 974.377] STEP زر المقود: كتم (MUTE)
+[ 977.126] EVENT mcu-key d=4 cmd=3 arg=4 payloadInts=[2 0 2 19983] raw=02 00 00 00 00 00 00 00 02 00 00 00 0F 4E 00 00
+[ 977.152] BCAST android.media.MASTER_MUTE_CHANGED_ACTION android.media.EXTRA_MASTER_VOLUME_MUTED=true
+[ 977.163] BCAST android.media.MASTER_MUTE_CHANGED_ACTION flags=1 android.media.EXTRA_MASTER_VOLUME_MUTED=true
+[ 978.200] EV[K.mcu] كتم (MUTE) → [mcu.hard[d=4 cmd=3 arg=4 payloadInts=[2 0 2 19983] raw=02 00 00 00 00 00 00 00 …]]
+[ 978.463] STEP زر المقود: الأمر الصوتي (VOICE)
+[ 984.464] EV[K.mcu] الأمر الصوتي (VOICE) → تُخطّي
+[ 984.465] STEP زر المقود: رد (أخضر)
+[ 988.066] EVENT mcu-key d=4 cmd=3 arg=4 payloadInts=[2 0 2 40029] raw=02 00 00 00 00 00 00 00 02 00 00 00 5D 9C 00 00
+[ 989.100] EV[K.mcu] رد (أخضر) → [mcu.hard[d=4 cmd=3 arg=4 payloadInts=[2 0 2 40029] raw=02 00 00 00 00 00 00 00 …]]
+[ 989.329] STEP زر المقود: إنهاء (أحمر)
+[ 992.016] EVENT mcu-key d=4 cmd=3 arg=4 payloadInts=[2 0 2 39772] raw=02 00 00 00 00 00 00 00 02 00 00 00 5C 9B 00 00
+[ 992.216] EVENT logic: onSourceChanged | 4099 | 1
+[ 992.218] EVENT logic: onFoucsStateChanged | 1 | 4099
+[ 992.264] EVENT usb playState=0
+[ 993.143] EV[K.mcu] إنهاء (أحمر) → [mcu.hard[d=4 cmd=3 arg=4 payloadInts=[2 0 2 39772] raw=02 00 00 00 00 00 00 00 …]]
+[ 993.371] STEP إلغاء التسجيل
+[ 993.372] EV[K.mcu] unregistDataChangedListener(4) -> 1
+[ 993.372] RESULT K.mcu = VERIFIED | وصلت 8 ضغطات خام (التنسيق في الدليل)
+[ 993.810] STEP هل ما زال المقود سليماً؟
+[ 996.273] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[ 996.276] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[ 996.279] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[ 996.281] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[ 996.284] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=3 flags=1 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[ 996.288] EVENT state: volume = 8
+[ 996.295] BCAST android.media.MASTER_MUTE_CHANGED_ACTION android.media.EXTRA_MASTER_VOLUME_MUTED=false
+[ 996.299] BCAST android.media.MASTER_MUTE_CHANGED_ACTION flags=0 android.media.EXTRA_MASTER_VOLUME_MUTED=false
+[ 999.685] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=7 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[ 999.689] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=7 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[ 999.692] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=7 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[ 999.694] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=7 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[ 999.698] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=3 flags=1 android.media.EXTRA_VOLUME_STREAM_VALUE=7 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[ 999.701] EVENT state: volume = 7
+[1000.776] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[1000.779] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[1000.781] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[1000.784] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[1000.786] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=3 flags=1 android.media.EXTRA_VOLUME_STREAM_VALUE=8 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=7
+[1000.788] EVENT state: volume = 8
+[1003.586] RESULT K.after = VERIFIED | الأزرار الأصلية تعمل بعد المستمع
+[1003.813] STEP سلامة أزرار المقود
+[1008.955] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=9 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[1008.957] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=9 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=9 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=9
+[1008.960] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=9 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[1008.961] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=8 flags=-2 android.media.EXTRA_VOLUME_STREAM_VALUE=9 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=9
+[1008.963] BCAST android.media.VOLUME_CHANGED_ACTION android.media.EXTRA_VOLUME_STREAM_TYPE_ALIAS=3 android.media.EXTRA_VOLUME_STREAM_TYPE=3 flags=1 android.media.EXTRA_VOLUME_STREAM_VALUE=9 android.media.EXTRA_PREV_VOLUME_STREAM_VALUE=8
+[1008.966] EVENT state: volume = 9
+[1011.510] RESULT K.after = VERIFIED | الأزرار الأصلية سليمة بعد الاختبارات
+[1011.738] STEP الدورة 1: وضع ON بدون تشغيل المحرك
+[1027.928] CAN-CHG Rear_Wiper_Output_Status 0 -> 2
+[1027.954] CAN-CHG IG1RelaySt 1 -> 0
+[1027.955] CAN-CHG IG2RelaySt 1 -> 0
+[1027.955] CAN-CHG Start_Switch_Status 2 -> 1
+[1027.955] CAN-CHG Anti_theft_status_indication 0 -> 1
+[1027.955] CAN-CHG PowerDistributionStatus 2 -> 1
+[1028.005] EVENT logic: onAccStateChanged | false | null
+[1028.015] EVENT state: acc = 0
+[1028.032] CAN-CHG Isolator_Relay__Status 1 -> 0
+[1028.032] CAN-CHG Start_Stop_Green_LED_Output_Status 1 -> 0
+[1028.032] CAN-CHG Daylight_Status 1 -> 0
+[1028.057] CAN-CHG Roof_Lamp_Status 0 -> 1
+[1028.115] CAN-CHG Start_Switch_Status 1 -> 0
+[1028.115] CAN-CHG Anti_theft_status_indication 1 -> 0
+[1028.117] CAN-CHG ACCRelaySt 1 -> 0
+[1028.117] CAN-CHG PowerDistributionStatus 1 -> 0
+[1028.140] CAN-CHG Roof_Lamp_Status 1 -> 0
+[1028.162] CAN-CHG KeyPositionStatus 0 -> 1
+[1028.320] CAN-CHG Roof_Lamp_Status 0 -> 1
+[1028.460] CAN-CHG IGSwitchSteerlockStatus 1 -> 3
+[1028.460] CAN-CHG PEPS_ICMInd 0 -> 4
+[1028.519] EVENT logic: onAccStateChanged | true | null
+[1028.529] EVENT state: acc = 1
+[1028.565] CAN-CHG IGSwitchSteerlockStatus 3 -> 1
+[1028.566] CAN-CHG Start_Switch_Status 0 -> 1
+[1028.607] CAN-CHG Anti_theft_status_indication 0 -> 1
+[1028.607] CAN-CHG ACCRelaySt 0 -> 1
+[1028.607] CAN-CHG PowerDistributionStatus 0 -> 1
+[1028.974] CAN-CHG Rear_Wiper_Output_Status 2 -> 0
+[1029.059] CAN-CHG IG1RelaySt 0 -> 1
+[1029.060] CAN-CHG IG2RelaySt 0 -> 1
+[1029.060] CAN-CHG Start_Switch_Status 1 -> 2
+[1029.060] CAN-CHG PowerDistributionStatus 1 -> 2
+[1029.112] CAN-CHG Isolator_Relay__Status 0 -> 1
+[1029.188] CAN-CHG Transmission_Warning_Lamp 0 -> 1
+[1029.214] CAN-CHG Passenger_airbag_cut_off_status 0 -> 1
+[1029.215] CAN-CHG Error_flag_of_the_airbag_ECU 0 -> 1
+[1029.233] CAN-CHG Roof_Lamp_Status 1 -> 0
+[1029.375] CAN-CHG Roof_Lamp_Status 0 -> 1
+[1029.629] CAN-CHG Roof_Lamp_Status 1 -> 0
+[1031.187] CAN-CHG Transmission_Warning_Lamp 1 -> 0
+[1033.454] CAN-CHG KeyPositionStatus 1 -> 0
+[1034.793] CAN-CHG Passenger_airbag_cut_off_status 1 -> 0
+[1034.793] CAN-CHG Error_flag_of_the_airbag_ECU 1 -> 0
+[1036.930] CAN-CHG PEPS_ICMInd 4 -> 0
+[1037.886] STEP عيّنة 1 (المحرك مطفأ)
+[1047.795] STEP شغّل المحرك
+[1049.871] CAN-CHG AmbientTemp 108 -> 106
+[1052.339] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1052.339] CAN-CHG BrakePedalStatus 0 -> 1
+[1052.413] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1052.545] CAN-CHG Anti_theft_status_indication 1 -> 2
+[1052.545] CAN-CHG KeyPositionStatus 0 -> 1
+[1053.463] EVENT logic: onAccStateChanged | false | null
+[1053.471] EVENT state: acc = 0
+[1053.549] CAN-CHG Start_Switch_Status 2 -> 3
+[1053.550] CAN-CHG ACCRelaySt 1 -> 0
+[1053.550] CAN-CHG StartRelaySt 0 -> 1
+[1053.550] CAN-CHG PowerDistributionStatus 2 -> 3
+[1053.667] CAN-CHG Start_Stop_Green_LED_Output_Status 0 -> 1
+[1053.667] CAN-CHG Daylight_Status 0 -> 1
+[1054.383] EVENT logic: onAccStateChanged | true | null
+[1054.393] EVENT state: acc = 1
+[1054.473] CAN-CHG Start_Switch_Status 3 -> 2
+[1054.474] CAN-CHG Anti_theft_status_indication 2 -> 0
+[1054.474] CAN-CHG ACCRelaySt 0 -> 1
+[1054.474] CAN-CHG StartRelaySt 1 -> 0
+[1054.475] CAN-CHG PowerDistributionStatus 3 -> 2
+[1054.845] STEP عيّنة 1 (المحرك شغّال)
+[1054.882] CAN-CHG AmbientTemp 106 -> 108
+[1054.957] CAN-CHG IGSwitchSteerlockStatus 1 -> 3
+[1055.186] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1055.255] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1055.255] CAN-CHG BrakePedalStatus 1 -> 0
+[1055.333] CAN-CHG IGSwitchSteerlockStatus 3 -> 1
+[1067.020] CAN-CHG KeyPositionStatus 1 -> 0
+[1069.152] STEP الدورة 2: أطفئ المحرك ثم أعد ON
+[1086.121] CAN-CHG Rear_Wiper_Output_Status 0 -> 2
+[1086.158] CAN-CHG Start_Switch_Status 2 -> 1
+[1086.181] CAN-CHG Isolator_Relay__Status 1 -> 0
+[1086.181] CAN-CHG Start_Stop_Green_LED_Output_Status 1 -> 0
+[1086.182] CAN-CHG Daylight_Status 1 -> 0
+[1086.242] CAN-CHG Roof_Lamp_Status 0 -> 1
+[1086.248] EVENT logic: onAccStateChanged | false | null
+[1086.253] EVENT state: acc = 0
+[1086.274] CAN-CHG IG1RelaySt 1 -> 0
+[1086.274] CAN-CHG IG2RelaySt 1 -> 0
+[1086.275] CAN-CHG Anti_theft_status_indication 0 -> 1
+[1086.276] CAN-CHG PowerDistributionStatus 2 -> 1
+[1086.346] CAN-CHG Start_Switch_Status 1 -> 0
+[1086.346] CAN-CHG Anti_theft_status_indication 1 -> 0
+[1086.346] CAN-CHG KeyPositionStatus 0 -> 1
+[1086.346] CAN-CHG ACCRelaySt 1 -> 0
+[1086.346] CAN-CHG PowerDistributionStatus 1 -> 0
+[1086.418] CAN-CHG Roof_Lamp_Status 1 -> 0
+[1086.529] CAN-CHG Roof_Lamp_Status 0 -> 1
+[1086.747] CAN-CHG IGSwitchSteerlockStatus 1 -> 3
+[1086.747] CAN-CHG PEPS_ICMInd 0 -> 4
+[1086.770] CAN-CHG Roof_Lamp_Status 1 -> 0
+[1086.832] CAN-CHG Roof_Lamp_Status 0 -> 1
+[1086.839] EVENT logic: onAccStateChanged | true | null
+[1086.848] EVENT state: acc = 1
+[1086.893] CAN-CHG IGSwitchSteerlockStatus 3 -> 1
+[1086.942] CAN-CHG Start_Switch_Status 0 -> 1
+[1086.943] CAN-CHG Anti_theft_status_indication 0 -> 1
+[1086.943] CAN-CHG ACCRelaySt 0 -> 1
+[1086.943] CAN-CHG PowerDistributionStatus 0 -> 1
+[1088.011] CAN-CHG Rear_Wiper_Output_Status 2 -> 0
+[1088.052] CAN-CHG IG1RelaySt 0 -> 1
+[1088.052] CAN-CHG IG2RelaySt 0 -> 1
+[1088.052] CAN-CHG Start_Switch_Status 1 -> 2
+[1088.052] CAN-CHG PowerDistributionStatus 1 -> 2
+[1088.105] CAN-CHG Isolator_Relay__Status 0 -> 1
+[1088.142] CAN-CHG Passenger_airbag_cut_off_status 0 -> 1
+[1088.142] CAN-CHG Error_flag_of_the_airbag_ECU 0 -> 1
+[1088.205] CAN-CHG Transmission_Warning_Lamp 0 -> 1
+[1088.224] CAN-CHG Roof_Lamp_Status 1 -> 0
+[1088.431] CAN-CHG Roof_Lamp_Status 0 -> 1
+[1088.683] CAN-CHG Roof_Lamp_Status 1 -> 0
+[1089.895] CAN-CHG AmbientTemp 108 -> 106
+[1090.100] CAN-CHG Transmission_Warning_Lamp 1 -> 0
+[1091.757] CAN-CHG KeyPositionStatus 1 -> 0
+[1093.712] CAN-CHG Passenger_airbag_cut_off_status 1 -> 0
+[1093.714] CAN-CHG Error_flag_of_the_airbag_ECU 1 -> 0
+[1094.997] STEP عيّنة 2 (المحرك مطفأ)
+[1095.955] CAN-CHG PEPS_ICMInd 4 -> 0
+[1099.901] CAN-CHG AmbientTemp 106 -> 108
+[1104.899] STEP شغّل المحرك
+[1110.640] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1110.641] CAN-CHG BrakePedalStatus 0 -> 1
+[1110.694] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1110.748] CAN-CHG Anti_theft_status_indication 1 -> 2
+[1110.748] CAN-CHG KeyPositionStatus 0 -> 1
+[1111.728] EVENT logic: onAccStateChanged | false | null
+[1111.736] EVENT state: acc = 0
+[1111.780] CAN-CHG ACCRelaySt 1 -> 0
+[1111.780] CAN-CHG PowerDistributionStatus 2 -> 3
+[1111.842] CAN-CHG Start_Switch_Status 2 -> 3
+[1111.842] CAN-CHG StartRelaySt 0 -> 1
+[1111.891] CAN-CHG Start_Stop_Green_LED_Output_Status 0 -> 1
+[1111.892] CAN-CHG Daylight_Status 0 -> 1
+[1112.561] EVENT logic: onAccStateChanged | true | null
+[1112.573] EVENT state: acc = 1
+[1112.642] CAN-CHG Start_Switch_Status 3 -> 2
+[1112.642] CAN-CHG Anti_theft_status_indication 2 -> 0
+[1112.642] CAN-CHG ACCRelaySt 0 -> 1
+[1112.642] CAN-CHG StartRelaySt 1 -> 0
+[1112.642] CAN-CHG PowerDistributionStatus 3 -> 2
+[1112.944] STEP عيّنة 2 (المحرك شغّال)
+[1113.036] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1113.036] CAN-CHG BrakePedalStatus 1 -> 0
+[1113.082] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1113.161] CAN-CHG IGSwitchSteerlockStatus 1 -> 3
+[1113.532] CAN-CHG IGSwitchSteerlockStatus 3 -> 1
+[1125.237] CAN-CHG KeyPositionStatus 1 -> 0
+[1127.256] STEP تحليل: أي إشارة تفصل بين الحالتين في الدورتين
+[1127.258] EV[V.engine] can.Anti_theft_status_indication: مطفأ=[1]  شغّال=[0]  (ثابتة في الدورتين)
+[1127.266] EV[V.engine] can.Start_Stop_Green_LED_Output_Status: مطفأ=[0]  شغّال=[1]  (ثابتة في الدورتين)
+[1127.269] RESULT V.engine = VERIFIED | 2 إشارة تفصل بين «ON بلا محرك» و«المحرك شغّال» وتتكرر في دورتين
+[1127.699] STEP قبل التركيب
+[1139.305] BCAST android.intent.action.MEDIA_EJECT android.os.storage.extra.STORAGE_VOLUME=StorageVolume: USB DISK (8A54-DC64)
+[1139.314] BCAST android.hardware.usb.action.USB_DEVICE_DETACHED device=UsbDevice[mName=/dev/bus/usb/001/003,mVe…
+[1139.323] BCAST android.hardware.usb.action.USB_DEVICE_DETACHED device=UsbDevice[mName=/dev/bus/usb/001/003,mVe…
+[1139.371] EVENT usb id3 hash=000007
+[1139.391] EVENT usb playState=0
+[1139.682] EVENT logic: onSourceChanged | 0 | 4099
+[1139.686] EVENT logic: onFoucsStateChanged | 1 | 0
+[1140.321] BCAST android.intent.action.MEDIA_UNMOUNTED android.os.storage.extra.STORAGE_VOLUME=StorageVolume: USB DISK (8A54-DC64)
+[1144.595] S.lighter: لقطة A أُخذت (589 مفتاح)
+[1144.829] STEP ركّب الجهاز
+[1156.198] STEP استخدم الجهاز
+[1191.834] STEP أخرج الجهاز
+[1199.925] CAN-CHG AmbientTemp 108 -> 106
+[1204.919] CAN-CHG AmbientTemp 106 -> 108
+[1209.927] CAN-CHG AmbientTemp 108 -> 106
+[1214.932] CAN-CHG AmbientTemp 106 -> 108
+[1216.360] STEP تلخيص الجهاز
+[1216.374] EV[S.lighter] تركيب: ~ mcu.d1.RADIO_TEXT:  -> Farhang     Farhang     Farhang     Farhang     Farhang         
+[1216.387] RESULT S.lighter = VERIFIED | 1 تغيّر عند التركيب (انظر الدليل)
+[1216.823] STEP ابدأ التسجيل
+[1219.913] CAN-CHG AmbientTemp 108 -> 106
+[1224.941] CAN-CHG AmbientTemp 106 -> 108
+[1229.916] CAN-CHG AmbientTemp 108 -> 106
+[1242.163] CAN-CHG Driver_Seat_Belt_Switch_Status 1 -> 0
+[1242.187] CAN-CHG Driver_seatbelt_lock_recognition 1 -> 0
+[1244.946] CAN-CHG AmbientTemp 106 -> 108
+[1246.472] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1246.473] CAN-CHG BrakePedalStatus 0 -> 1
+[1246.578] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1247.749] CAN-CHG Hand_Brake_Switch_Status 1 -> 0
+[1249.418] CAN-CHG Transmission_EOL_Status 39 -> 43
+[1249.419] CAN-CHG Shifter_Lever_Signals 9 -> 10
+[1249.504] CAN-CHG Reversing_Lamp_Status 0 -> 1
+[1249.558] CAN-CHG Transmission_EOL_Status 43 -> 47
+[1249.558] CAN-CHG Shifter_Lever_Signals 10 -> 11
+[1249.582] CAN-CHG Reversing_Lamp_Status 1 -> 0
+[1249.640] CAN-CHG Transmission_EOL_Status 47 -> 63
+[1249.641] CAN-CHG Shifter_Lever_Signals 11 -> 15
+[1249.739] CAN-CHG Transmission_EOL_Status 63 -> 51
+[1249.739] CAN-CHG Shifter_Lever_Signals 15 -> 12
+[1251.326] CAN-CHG Transmission_EOL_Status 51 -> 47
+[1251.326] CAN-CHG Shifter_Lever_Signals 12 -> 11
+[1251.422] CAN-CHG Transmission_EOL_Status 47 -> 43
+[1251.423] CAN-CHG Shifter_Lever_Signals 11 -> 10
+[1251.509] CAN-CHG Reversing_Lamp_Status 0 -> 1
+[1251.533] CAN-CHG Transmission_EOL_Status 43 -> 39
+[1251.534] CAN-CHG Shifter_Lever_Signals 10 -> 9
+[1251.598] CAN-CHG Reversing_Lamp_Status 1 -> 0
+[1252.944] STEP يسجّل أثناء القيادة
+[1255.209] CAN-CHG Transmission_EOL_Status 39 -> 47
+[1255.209] CAN-CHG Shifter_Lever_Signals 9 -> 11
+[1255.209] CAN-CHG Reversing_Lamp_Status 0 -> 1
+[1255.312] CAN-CHG Transmission_EOL_Status 47 -> 51
+[1255.312] CAN-CHG Shifter_Lever_Signals 11 -> 12
+[1255.312] CAN-CHG Reversing_Lamp_Status 1 -> 0
+[1255.973] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1255.973] CAN-CHG BrakePedalStatus 1 -> 0
+[1255.998] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1257.003] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1257.003] CAN-CHG Left_Indicator_Lamp_Status 0 -> 1
+[1257.041] CAN-CHG LH_Indicator_Switch_Status 0 -> 1
+[1257.042] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1257.042] CAN-CHG Indicator_Lamps_Command 0 -> 2
+[1257.353] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1257.354] CAN-CHG Left_Indicator_Lamp_Status 1 -> 0
+[1257.423] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1257.753] CAN-CHG Left_Indicator_Lamp_Status 0 -> 1
+[1258.088] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1258.088] CAN-CHG Left_Indicator_Lamp_Status 1 -> 0
+[1258.131] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1258.441] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1258.442] CAN-CHG Left_Indicator_Lamp_Status 0 -> 1
+[1258.493] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1258.753] CAN-CHG Left_Indicator_Lamp_Status 1 -> 0
+[1258.800] CAN-CHG LH_Indicator_Switch_Status 1 -> 0
+[1258.801] CAN-CHG Indicator_Lamps_Command 2 -> 0
+[1259.927] CAN-CHG RRTyreTemperatureValue 65 -> 55
+[1259.928] CAN-CHG RRTyrePressureValue 94 -> 85
+[1260.149] CAN-CHG Door_Lock_Output__Status 0 -> 1
+[1260.310] CAN-CHG Door_Lock_Output__Status 1 -> 0
+[1260.380] CAN-CHG FLH_Actuator_Switch_Status 1 -> 0
+[1265.932] CAN-CHG Transmission_EOL_Status 51 -> 55
+[1265.933] CAN-CHG Shifter_Lever_Signals 12 -> 13
+[1266.013] CAN-CHG FLTyrePressureValue 94 -> 87
+[1266.014] CAN-CHG FLTyreTemperatureValue 65 -> 56
+[1266.851] CAN-CHG RLtyreTemperatureValue 65 -> 57
+[1266.852] CAN-CHG RLTyrePressureValue 94 -> 91
+[1266.961] CAN-CHG Transmission_EOL_Status 55 -> 15
+[1266.961] CAN-CHG Shifter_Lever_Signals 13 -> 3
+[1268.030] CAN-CHG FRTyrePressureValue 94 -> 89
+[1268.030] CAN-CHG FRTyreTemperatureValue 65 -> 57
+[1269.316] CAN-CHG Transmission_EOL_Status 15 -> 11
+[1269.317] CAN-CHG Shifter_Lever_Signals 3 -> 2
+[1270.461] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1270.461] CAN-CHG BrakePedalStatus 0 -> 1
+[1270.497] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1272.102] CAN-CHG Transmission_EOL_Status 11 -> 7
+[1272.102] CAN-CHG Shifter_Lever_Signals 2 -> 1
+[1272.103] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1272.181] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1272.181] CAN-CHG BrakePedalStatus 1 -> 0
+[1272.443] CAN-CHG RRTyrePressureValue 85 -> 87
+[1278.507] CAN-CHG FLTyrePressureValue 87 -> 88
+[1279.304] CAN-CHG RLTyrePressureValue 91 -> 93
+[1284.932] CAN-CHG Transmission_EOL_Status 7 -> 11
+[1284.932] CAN-CHG Shifter_Lever_Signals 1 -> 2
+[1289.920] CAN-CHG Transmission_EOL_Status 11 -> 15
+[1289.920] CAN-CHG Shifter_Lever_Signals 2 -> 3
+[1292.315] CAN-CHG Transmission_EOL_Status 15 -> 19
+[1292.315] CAN-CHG Shifter_Lever_Signals 3 -> 4
+[1294.912] CAN-CHG Transmission_EOL_Status 19 -> 15
+[1294.912] CAN-CHG Shifter_Lever_Signals 4 -> 3
+[1306.831] CAN-CHG Transmission_EOL_Status 15 -> 11
+[1306.831] CAN-CHG Shifter_Lever_Signals 3 -> 2
+[1312.794] CAN-CHG Transmission_EOL_Status 11 -> 51
+[1312.794] CAN-CHG Shifter_Lever_Signals 2 -> 12
+[1314.975] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1315.007] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1315.103] CAN-CHG BrakePedalStatus 0 -> 1
+[1319.962] CAN-CHG AmbientTemp 108 -> 106
+[1330.042] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1330.043] CAN-CHG Left_Indicator_Lamp_Status 0 -> 1
+[1330.137] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1330.179] CAN-CHG LH_Indicator_Switch_Status 0 -> 1
+[1330.183] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1330.183] CAN-CHG Indicator_Lamps_Command 0 -> 2
+[1330.183] CAN-CHG BrakePedalStatus 1 -> 0
+[1330.208] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1330.433] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1330.433] CAN-CHG Left_Indicator_Lamp_Status 1 -> 0
+[1330.499] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1330.793] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1330.794] CAN-CHG Left_Indicator_Lamp_Status 0 -> 1
+[1330.827] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1331.155] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1331.155] CAN-CHG Left_Indicator_Lamp_Status 1 -> 0
+[1331.233] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1331.507] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1331.507] CAN-CHG Left_Indicator_Lamp_Status 0 -> 1
+[1331.543] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1331.860] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1331.860] CAN-CHG Left_Indicator_Lamp_Status 1 -> 0
+[1331.953] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1332.245] CAN-CHG Left_Indicator_Lamp_Status 0 -> 1
+[1332.570] CAN-CHG Left_Indicator_Lamp_Status 1 -> 0
+[1332.916] CAN-CHG Left_Indicator_Lamp_Status 0 -> 1
+[1333.298] CAN-CHG Left_Indicator_Lamp_Status 1 -> 0
+[1333.638] CAN-CHG Left_Indicator_Lamp_Status 0 -> 1
+[1334.031] CAN-CHG Left_Indicator_Lamp_Status 1 -> 0
+[1335.096]   (Buzzer_Output__Status: أُخفي 16 تغيّراً متكرراً)
+[1335.097] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1335.097]   (Left_Indicator_Lamp_Status: أُخفي 2 تغيّراً متكرراً)
+[1335.097] CAN-CHG Left_Indicator_Lamp_Status 0 -> 1
+[1335.128] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1335.459] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1335.459] CAN-CHG Left_Indicator_Lamp_Status 1 -> 0
+[1335.553] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1335.847] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1335.912] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1335.976] CAN-CHG LH_Indicator_Switch_Status 1 -> 0
+[1335.977] CAN-CHG Indicator_Lamps_Command 2 -> 0
+[1336.083] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1336.083] CAN-CHG BrakePedalStatus 0 -> 1
+[1336.187] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1336.769] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1336.892] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1336.894] CAN-CHG BrakePedalStatus 1 -> 0
+[1339.991] CAN-CHG AmbientTemp 106 -> 108
+[1347.621] CAN-CHG Transmission_EOL_Status 51 -> 55
+[1347.622] CAN-CHG Shifter_Lever_Signals 12 -> 13
+[1351.039] CAN-CHG Transmission_EOL_Status 55 -> 15
+[1351.039] CAN-CHG Shifter_Lever_Signals 13 -> 3
+[1352.110] CAN-CHG FLTyrePressureValue 88 -> 89
+[1352.187] CAN-CHG Transmission_EOL_Status 15 -> 19
+[1352.187] CAN-CHG Shifter_Lever_Signals 3 -> 4
+[1353.937] CAN-CHG Transmission_EOL_Status 19 -> 23
+[1353.937] CAN-CHG Shifter_Lever_Signals 4 -> 5
+[1358.183] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1358.240] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1358.241] CAN-CHG BrakePedalStatus 0 -> 1
+[1359.285] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1359.402] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1359.403] CAN-CHG BrakePedalStatus 1 -> 0
+[1359.928] CAN-CHG AmbientTemp 108 -> 106
+[1362.624] CAN-CHG Transmission_EOL_Status 23 -> 27
+[1362.624] CAN-CHG Shifter_Lever_Signals 5 -> 6
+[1364.978] CAN-CHG AmbientTemp 106 -> 108
+[1365.548] CAN-CHG Transmission_EOL_Status 27 -> 23
+[1365.548] CAN-CHG Shifter_Lever_Signals 6 -> 5
+[1366.624] CAN-CHG Transmission_EOL_Status 23 -> 19
+[1366.624] CAN-CHG Shifter_Lever_Signals 5 -> 4
+[1369.924] CAN-CHG AmbientTemp 108 -> 106
+[1373.324] CAN-CHG Transmission_EOL_Status 19 -> 51
+[1373.330] CAN-CHG Shifter_Lever_Signals 4 -> 12
+[1375.479] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1375.517] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1375.641] CAN-CHG BrakePedalStatus 0 -> 1
+[1378.898] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1378.939] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1379.064] CAN-CHG BrakePedalStatus 1 -> 0
+[1382.888] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1382.889] CAN-CHG BrakePedalStatus 0 -> 1
+[1382.983] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1385.552] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1385.592] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1385.712] CAN-CHG BrakePedalStatus 1 -> 0
+[1386.021] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1386.067] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1386.068] CAN-CHG BrakePedalStatus 0 -> 1
+[1386.680] CAN-CHG BrakePedalStatus 1 -> 0
+[1386.709] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1386.764] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1389.936] CAN-CHG AmbientTemp 106 -> 108
+[1394.655] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1394.655] CAN-CHG BrakePedalStatus 0 -> 1
+[1394.773] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1395.391] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1395.391] CAN-CHG BrakePedalStatus 1 -> 0
+[1395.481] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1395.586] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1395.587] CAN-CHG BrakePedalStatus 0 -> 1
+[1395.649] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1396.189] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1396.260] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1396.260] CAN-CHG BrakePedalStatus 1 -> 0
+[1396.368] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1396.369] CAN-CHG BrakePedalStatus 0 -> 1
+[1396.414] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1398.303] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1398.422] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1398.423] CAN-CHG BrakePedalStatus 1 -> 0
+[1401.140] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1401.140] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1401.180] CAN-CHG RH_Indicator_Switch_Status 0 -> 1
+[1401.181] CAN-CHG Indicator_Lamps_Command 0 -> 1
+[1401.226] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1401.487] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1401.487] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1401.535] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1401.817] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1401.818] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1401.910] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1402.197] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1402.197] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1402.239] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1402.564] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1402.564] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1402.612] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1402.965] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1403.311] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1403.312] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1403.340] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1403.636] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1403.991] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1404.348] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1404.747] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1404.964] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1404.965] CAN-CHG BrakePedalStatus 0 -> 1
+[1404.999] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1405.113] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1405.687] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1405.717] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1405.834] CAN-CHG BrakePedalStatus 1 -> 0
+[1406.226]   (Buzzer_Output__Status: أُخفي 11 تغيّراً متكرراً)
+[1406.226] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1406.539]   (Right_Indicator_Lamp_Status: أُخفي 3 تغيّراً متكرراً)
+[1406.539] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1406.539] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1406.562] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1406.882] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1406.883] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1406.944] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1407.259] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1407.583] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1407.584] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1407.646] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1407.939] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1407.939] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1408.025] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1408.345] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1408.679] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1408.679] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1408.749] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1409.010] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1409.010] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1409.292] CAN-CHG RRTyreTemperatureValue 55 -> 56
+[1409.293] CAN-CHG RRTyrePressureValue 87 -> 88
+[1409.394] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1409.759] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1409.939] CAN-CHG AmbientTemp 108 -> 106
+[1410.126] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1410.488] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1411.258]   (Buzzer_Output__Status: أُخفي 10 تغيّراً متكرراً)
+[1411.258] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1411.343] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1411.375] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1411.444] CAN-CHG BrakePedalStatus 0 -> 1
+[1411.534] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1411.586] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1411.924]   (Right_Indicator_Lamp_Status: أُخفي 3 تغيّراً متكرراً)
+[1411.925] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1412.292] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1412.292] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1412.292] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1412.351] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1412.395] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1412.396] CAN-CHG BrakePedalStatus 1 -> 0
+[1412.634] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1412.635] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1412.699] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1413.022] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1413.023] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1413.057] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1413.373] CAN-CHG Right_Indicator_Lamp_Status 0 -> 1
+[1413.374] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1413.413] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1413.525] CAN-CHG Right_Indicator_Lamp_Status 1 -> 0
+[1413.628] CAN-CHG FLTyrePressureValue 89 -> 90
+[1413.628] CAN-CHG FLTyreTemperatureValue 56 -> 57
+[1413.683] CAN-CHG RH_Indicator_Switch_Status 1 -> 0
+[1413.683] CAN-CHG Indicator_Lamps_Command 1 -> 0
+[1414.965] CAN-CHG AmbientTemp 106 -> 108
+[1416.828] CAN-CHG RLTyrePressureValue 93 -> 94
+[1417.032] CAN-CHG FRTyrePressureValue 89 -> 90
+[1417.033] CAN-CHG FRTyreTemperatureValue 57 -> 58
+[1419.254] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1419.255] CAN-CHG BrakePedalStatus 0 -> 1
+[1419.386] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1419.951] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1419.952] CAN-CHG BrakePedalStatus 1 -> 0
+[1419.982] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1426.571] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1426.571] CAN-CHG BrakePedalStatus 0 -> 1
+[1426.596] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1427.517] CAN-CHG Transmission_EOL_Status 51 -> 47
+[1427.517] CAN-CHG Shifter_Lever_Signals 12 -> 11
+[1427.813] CAN-CHG Transmission_EOL_Status 47 -> 43
+[1427.814] CAN-CHG Shifter_Lever_Signals 11 -> 10
+[1427.814] CAN-CHG Reversing_Lamp_Status 0 -> 1
+[1428.149] EVENT logic: onBackStateChanged | true | null
+[1428.204] EVENT state: back = 1
+[1428.303] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1428.306] CAN-CHG BrakePedalStatus 1 -> 0
+[1428.420] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1430.526] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1430.588] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1430.589] CAN-CHG BrakePedalStatus 0 -> 1
+[1430.943] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1430.944] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1430.952] CAN-CHG BrakePedalStatus 1 -> 0
+[1432.607] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1432.607] CAN-CHG BrakePedalStatus 0 -> 1
+[1432.669] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1434.365] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1434.426] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1434.427] CAN-CHG BrakePedalStatus 1 -> 0
+[1435.160] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1435.160] CAN-CHG BrakePedalStatus 0 -> 1
+[1435.161] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1435.513] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1435.585] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1435.585] CAN-CHG BrakePedalStatus 1 -> 0
+[1436.325] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1436.416] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1436.493] CAN-CHG BrakePedalStatus 0 -> 1
+[1440.008] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1440.095] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1440.248] CAN-CHG BrakePedalStatus 1 -> 0
+[1440.861] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1440.861] CAN-CHG BrakePedalStatus 0 -> 1
+[1440.933] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1443.724] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1443.824] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1443.824] CAN-CHG BrakePedalStatus 1 -> 0
+[1444.029] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1444.029] CAN-CHG BrakePedalStatus 0 -> 1
+[1444.186] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1444.406] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1444.590] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1444.595] CAN-CHG BrakePedalStatus 1 -> 0
+[1447.362] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1447.438] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1447.631] CAN-CHG Buzzer_Output__Status 0 -> 1
+[1447.698] CAN-CHG Buzzer_Output__Status 1 -> 0
+[1450.226] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1450.226] CAN-CHG BrakePedalStatus 0 -> 1
+[1450.323] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1450.501] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1450.621] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1450.622] CAN-CHG BrakePedalStatus 1 -> 0
+[1455.318] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1455.318] CAN-CHG BrakePedalStatus 0 -> 1
+[1455.493] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1455.661] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1455.663] CAN-CHG BrakePedalStatus 1 -> 0
+[1455.738] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1459.308] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1459.433] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1459.433] CAN-CHG BrakePedalStatus 0 -> 1
+[1459.680] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1459.744] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1459.745] CAN-CHG BrakePedalStatus 1 -> 0
+[1461.223] CAN-CHG Brake_Lamp_Status 0 -> 1
+[1461.337] CAN-CHG Brake_Pedal_Switch_Status 0 -> 1
+[1461.337] CAN-CHG BrakePedalStatus 0 -> 1
+[1462.208] CAN-CHG Transmission_EOL_Status 43 -> 39
+[1462.209] CAN-CHG Shifter_Lever_Signals 10 -> 9
+[1462.209] CAN-CHG Reversing_Lamp_Status 1 -> 0
+[1462.352] EVENT logic: onBackStateChanged | false | null
+[1462.405] EVENT state: back = 0
+[1464.862] CAN-CHG Hand_Brake_Switch_Status 0 -> 1
+[1465.172] CAN-CHG Brake_Pedal_Switch_Status 1 -> 0
+[1465.250] CAN-CHG Brake_Lamp_Status 1 -> 0
+[1465.324] CAN-CHG BrakePedalStatus 1 -> 0
+[1475.767] EV[V.drive] أقصى سرعة=58 كم/س ؛ المسافة=961 م ؛ تغيّرات الغيار=[10>9, 11>10, 11>12, 12>11, 12>13, 13>3, 1>2, 2>1, 2>12, 2>3, 3>2, 3>4, 4>12, 4>3, 4>5, 5>4, 5>6, 6>5, 9>11] ؛ انتقالات يدوية=16 ؛ أحداث أزرار=0
+[1475.767] RESULT V.drive = VERIFIED | سُجّلت رحلة؛ انتقالات يدوية=16، أحداث أزرار=0
+[1475.768] RESULT V.manual = VERIFIED | التعشيق اليدوي رُصد أثناء السير (16 انتقال) — تسلسل القيم في دليل V.drive
+[1475.768] WIZARD الجولة الكاملة: اكتمل. نجح 99 · فشل 0 · تخطّي 15
+[1481.375] EVENT logic: onSourceChanged | 4099 | 0
+[1481.377] EVENT logic: onFoucsStateChanged | 1 | 4099
+[1509.918] CAN-CHG AmbientTemp 108 -> 110
+[1514.911] CAN-CHG AmbientTemp 110 -> 108
+[1524.948] CAN-CHG AmbientTemp 108 -> 110
+[1539.596] 
+[1539.597] ===== اختبار موجَّه: القفل المركزي =====
+[1539.598] STEP اقفل السيارة
+[1547.034] CAN-CHG Door_Lock_Output__Status 0 -> 2
+[1547.061] CAN-CHG Master_Lock_Switch_Status 0 -> 1
+[1547.151] CAN-CHG FLH_Actuator_Switch_Status 0 -> 1
+[1547.244] CAN-CHG Door_Lock_Output__Status 2 -> 0
+[1547.284] CAN-CHG Master_Lock_Switch_Status 1 -> 0
+[1548.861] STEP اقفل السيارة
+[1556.338] CAN-CHG Door_Lock_Output__Status 0 -> 1
+[1556.362] CAN-CHG Master_Lock_Switch_Status 0 -> 1
+[1556.429] CAN-CHG Master_Lock_Switch_Status 1 -> 0
+[1556.522] CAN-CHG Door_Lock_Output__Status 1 -> 0
+[1556.552] CAN-CHG FLH_Actuator_Switch_Status 1 -> 0
+[1561.488] EV[V.lock] قفل: نبضات=[Door_Lock_Output__Status(0>1), Door_Lock_Output__Status(1>0), FLH_Actuator_Switch_Status(1>0), Master_Lock_Switch_Status(0>1), Master_Lock_Switch_Status(1>0)] | تغيّر ثابت بعد 5 ث=[FLH_Actuator_Switch_Status 1→0]
+[1561.715] STEP افتح القفل
+[1564.142] CAN-CHG Door_Lock_Output__Status 0 -> 2
+[1564.165] CAN-CHG Master_Lock_Switch_Status 0 -> 1
+[1564.313] CAN-CHG Door_Lock_Output__Status 2 -> 0
+[1564.353] CAN-CHG FLH_Actuator_Switch_Status 0 -> 1
+[1564.353] CAN-CHG Master_Lock_Switch_Status 1 -> 0
+[1569.338] EV[V.lock] فتح: نبضات=[Door_Lock_Output__Status(0>2), Door_Lock_Output__Status(2>0), FLH_Actuator_Switch_Status(0>1), Master_Lock_Switch_Status(0>1), Master_Lock_Switch_Status(1>0)] | تغيّر ثابت بعد 5 ث=[FLH_Actuator_Switch_Status 0→1]
+[1569.581] STEP تلخيص القفل
+[1569.582] RESULT V.lock = VERIFIED | توجد إشارة ثابتة تتغيّر مع القفل والفتح (انظر الدليل)
+[1570.009] WIZARD القفل المركزي: اكتمل. نجح 3 · فشل 0 · تخطّي 0
+[1579.317] 
+[1579.317] ===== اختبار موجَّه: جهاز الولاعة =====
+[1579.318] STEP قبل التركيب
+[1579.956] CAN-CHG AmbientTemp 110 -> 112
+[1584.925] CAN-CHG AmbientTemp 112 -> 110
+[1589.955] CAN-CHG AmbientTemp 110 -> 112
+[1592.099] S.lighter: لقطة A أُخذت (589 مفتاح)
+[1592.337] STEP ركّب الجهاز
+[1594.959] CAN-CHG AmbientTemp 112 -> 110
+[1599.958] CAN-CHG AmbientTemp 110 -> 112
+[1639.951] CAN-CHG AmbientTemp 112 -> 114
+[1649.275] STEP استخدم الجهاز
+[1653.791] STEP أخرج الجهاز
+[1658.080] CAN-CHG RRTyreTemperatureValue 56 -> 57
+[1658.291] STEP تلخيص الجهاز
+[1658.292] RESULT S.lighter = UNRESOLVED | لم تكتمل اللقطات
+[1658.721] WIZARD جهاز الولاعة: اكتمل. نجح 3 · فشل 0 · تخطّي 2
+[1665.473] CAN-CHG FRTyrePressureValue 90 -> 91
+[1665.474] CAN-CHG FRTyreTemperatureValue 58 -> 59
+[1666.575] CAN-CHG RLtyreTemperatureValue 57 -> 58
+[1714.947] 
+[1714.948] ===== اختبار موجَّه: دفتر الهاتف =====
+[1714.949] STEP السماح بالمزامنة
+[1720.859] CAN-CHG FLTyreTemperatureValue 57 -> 58
+[1741.964] STEP مزامنة دفتر الهاتف
+[1744.923] CAN-CHG AmbientTemp 114 -> 112
+[1751.174] EVENT logic: onSourceChanged | 3 | 4099
+[1751.175] EVENT logic: onFoucsStateChanged | 1 | 3
+[1752.895] EVENT logic: onSourceChanged | 0 | 3
+[1752.896] EVENT logic: onFoucsStateChanged | 1 | 0
+[1769.928] CAN-CHG AmbientTemp 112 -> 114
+[1786.438] EVENT logic: onSourceChanged | 3 | 0
+[1786.450] EVENT logic: onFoucsStateChanged | 1 | 3
+[1795.601] WIZARD دفتر الهاتف: اكتمل. نجح 1 · فشل 0 · تخطّي 1
+[1798.194] EVENT logic: onSourceChanged | 4099 | 3
+[1798.196] EVENT logic: onFoucsStateChanged | 1 | 4099
+[1824.955] CAN-CHG AmbientTemp 114 -> 112
+[1834.951] CAN-CHG AmbientTemp 112 -> 114
+[1839.941] CAN-CHG AmbientTemp 114 -> 112
+[1874.230] 
+[1874.231] ===== اختبار موجَّه: المكالمات =====
+[1874.231] STEP ابدأ المكالمة
+[1879.952] CAN-CHG AmbientTemp 112 -> 114
+[1884.943] CAN-CHG AmbientTemp 114 -> 112
+[1896.177] STEP الرنين
+[1905.216] EVENT state: btPhoneState = 0
+[1905.229] EVENT state: btPhoneState = 2
+[1905.315] EVENT logic: receiverFoucsStateChanged | -2 | 4099
+[1905.325] EVENT logic: onThirdSourceChanged | 13 | 4099
+[1907.140] EVENT state: btPhoneState = 0
+[1907.153] EVENT state: btPhoneState = 2
+[1915.817] KEY-EVENT code=4 (KEYCODE_BACK) dev=Virtual src=0x101 scan=0
+[1918.717] EVENT state: btPhoneState = 7
+[1918.734] EVENT state: btPhoneState = 3
+[1918.811] EVENT logic: receiverFoucsStateChanged | 1 | 4099
+[1918.822] EVENT logic: onThirdSourceChanged | 4096 | 4099
+[1922.654] STEP الرد
+[1924.949] CAN-CHG AmbientTemp 112 -> 114
+[1926.175] STEP الإنهاء
+[1930.608] STEP تلخيص المكالمة
+[1930.609] EV[BT.call] قبل الرنين: 0@9.2s 2@9.2s 0@11.1s 2@11.2s 7@22.7s 3@22.7s  | sys.btcall=false brokerInCall=0
+[1930.609] EV[BT.call] من الرنين إلى الرد: (لا أحداث)  | sys.btcall=false brokerInCall=0
+[1930.609] EV[BT.call] من الرد إلى الإنهاء: (لا أحداث)  | sys.btcall=false brokerInCall=0
+[1930.609] EV[BT.call] بعد الإنهاء: (لا أحداث)  | sys.btcall=false brokerInCall=0
+[1930.610] RESULT BT.call = PARTIAL | 1/4 مراحل فيها أحداث؛ الجدول بالأزمنة في الدليل (تُعتمد القيم الظاهرة في كل مرحلة)
+[1931.035] WIZARD المكالمات: اكتمل. نجح 5 · فشل 0 · تخطّي 0
+[1939.931] CAN-CHG AmbientTemp 114 -> 112
+[1947.453] BCAST android.hardware.usb.action.USB_DEVICE_ATTACHED device=UsbDevice[mName=/dev/bus/usb/001/004,mVe…
+[1947.454] BCAST android.hardware.usb.action.USB_DEVICE_ATTACHED device=UsbDevice[mName=/dev/bus/usb/001/004,mVe…
+[1949.497] BCAST android.intent.action.MEDIA_MOUNTED android.os.storage.extra.STORAGE_VOLUME=StorageVolume: USB DISK (8A54-DC64)
+[1950.109] EVENT logic: onSourceChanged | 1 | 4099
+[1950.110] EVENT logic: onFoucsStateChanged | 1 | 1
+[1950.866] EVENT usb id3 hash=40f9b0
+[1950.900] EVENT usb playState=1
+[1954.989] CAN-CHG AmbientTemp 112 -> 114
+[1961.293] EVENT logic: onSourceChanged | 4099 | 1
+[1961.296] EVENT logic: onFoucsStateChanged | 1 | 4099
+[1961.338] EVENT usb playState=0
+[1978.657] CAN-CHG RLtyreTemperatureValue 58 -> 59
+[1994.623] RESULT SVC.btsvc = NOT_AVAILABLE | لم تظهر zhbt_service طوال الجلسة (33 دقيقة، بما فيها حالات الاتصال/المكالمة إن أُجريت)

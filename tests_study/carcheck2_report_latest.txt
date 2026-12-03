@@ -1,0 +1,327 @@
+CarCheck 2.1 — تقرير الفحص (2026-11-15 09:28)
+الجهاز: AOSP on zh_dragon / Android 7.1.2 (SDK 25)
+الحالة عند الحفظ: السرعة 0 كم/س  |  الغيار P  |  الطاقة ON  |  اليد ✓  |  فرامل ✗
+الملخص: لم يُحسم 3 · مؤكَّد 34 · لا يعمل 5 · جزئي 2 · غير متاح 14 · تم التخطي 0 · لم يُنفَّذ (أمان) 0
+
+== البيئة ==
+[مؤكَّد] ENV.perm — الصلاحيات الفعلية (تعديل الإعدادات، النافذة العائمة، التخزين، الموقع)
+    الخلاصة: كل الصلاحيات ممنوحة
+    · canWrite=true overlay=true WRITE_EXTERNAL_STORAGE=Y ACCESS_FINE_LOCATION=Y BLUETOOTH=Y WRITE_SETTINGS=Y SYSTEM_ALERT_WINDOW=Y MODIFY_AUDIO_SETTINGS=Y
+    · canWrite=true overlay=true WRITE_EXTERNAL_STORAGE=Y ACCESS_FINE_LOCATION=Y BLUETOOTH=Y WRITE_SETTINGS=Y SYSTEM_ALERT_WINDOW=Y MODIFY_AUDIO_SETTINGS=Y
+    · canWrite=true overlay=true WRITE_EXTERNAL_STORAGE=Y ACCESS_FINE_LOCATION=Y BLUETOOTH=Y WRITE_SETTINGS=Y SYSTEM_ALERT_WINDOW=Y MODIFY_AUDIO_SETTINGS=Y
+[مؤكَّد] ENV.inv — الحزم والمكوّنات المصدَّرة الفعلية على هذه الشاشة
+    الخلاصة: 23 حزمة؛ 68 action مختلفة (انظر السجل لقائمة كل مكوّن)
+    · factory/related packages found: 23; distinct actions: 68
+    · MEDIA_BUTTON receivers: com.estrongs.android.pop/com.estrongs.android.pop.app.AudioPlayerService$MediaButtonReceiver
+    · factory/related packages found: 23; distinct actions: 68
+    · MEDIA_BUTTON receivers: com.estrongs.android.pop/com.estrongs.android.pop.app.AudioPlayerService$MediaButtonReceiver
+    · factory/related packages found: 23; distinct actions: 68
+    · MEDIA_BUTTON receivers: com.estrongs.android.pop/com.estrongs.android.pop.app.AudioPlayerService$MediaButtonReceiver
+[مؤكَّد] ENV.input — أجهزة الإدخال المعرّفة (أزرار المقود/اللوحة)
+    الخلاصة: 1 جهاز إدخال
+    · input devices: [Goodix Capacitive TouchScreen -> event0]
+    · input devices: [Goodix Capacitive TouchScreen -> event0]
+    · input devices: [Goodix Capacitive TouchScreen -> event0]
+[مؤكَّد] ENV.logcat — هل تُقرأ سجلات التطبيقات الأصلية (BtMusic/Logic/GOC)؟
+    الخلاصة: سجلات التطبيقات الأخرى مقروءة
+    · logcat lines visible (last 300): 21
+    · logcat lines visible (last 300): 23
+    · logcat lines visible (last 300): 23
+[مؤكَّد] ENV.home — صلاحية كون التطبيق HOME والمعالج الحالي
+    الخلاصة: المرشحون: 3
+    · HOME candidates: com.zhonghong.launcher com.wicardtech.wicardcl com.android.settings ; default=android
+    · HOME candidates: com.zhonghong.launcher com.wicardtech.wicardcl com.android.settings ; default=android
+    · HOME candidates: com.zhonghong.launcher com.wicardtech.wicardcl com.android.settings ; default=android
+
+== الخدمات ==
+[مؤكَّد] SVC.can — CAN: الربط والقراءة والإشعارات
+    الخلاصة: 159 إشارة مفكوكة
+    · decoded signals = 159 ; السرعة 0 كم/س  |  الغيار P  |  الطاقة ON  |  اليد ✓  |  فرامل ✗
+    · odometer raw32 = 35159424 m -> 35159 km
+    · decoded signals = 159 ; السرعة 0 كم/س  |  الغيار P  |  الطاقة ON  |  اليد ✓  |  فرامل ✗
+    · odometer raw32 = 35159424 m -> 35159 km
+    · decoded signals = 159 ; السرعة 0 كم/س  |  الغيار P  |  الطاقة ON  |  اليد ✓  |  فرامل ✗
+    · odometer raw32 = 35159424 m -> 35159 km
+[مؤكَّد] SVC.rebind — CAN: إعادة الربط بعد الفصل (متانة اللانشر)
+    الخلاصة: أُعيد الربط وعادت البيانات
+    · after rebind: connected=true signals=159 canAlive=true
+    · after rebind: connected=true signals=159 canAlive=true
+    · after rebind: connected=true signals=159 canAlive=true
+[مؤكَّد] SVC.logic — Logic: القراءة وتسجيل نطاقي الأحداث 1 و2
+    الخلاصة: قراءة 10/10، تسجيل النطاقين 1+2 mask=6
+    · getters ok 10/10; domains registered mask=6
+    · getters ok 10/10; domains registered mask=6
+    · getters ok 10/10; domains registered mask=6
+[مؤكَّد] SVC.mcu — MCU: القراءة الشاملة والمفتاحية
+    الخلاصة: قراءة النطاقات 1-3: 3/3
+    · domain 1 keys: class=s:radio result=s:{"HAVESIG":false,"… status=s:off
+    · domain 2 keys: class=s:setup result=s:{"AM_LIMITER":10,"… status=s:ok
+    · domain 3 keys: class=s:system result=s:{"ACC_STATE":true,… status=s:ok
+    · domain 1 keys: class=s:radio result=s:{"HAVESIG":false,"… status=s:off
+    · domain 2 keys: class=s:setup result=s:{"AM_LIMITER":10,"… status=s:ok
+    · domain 3 keys: class=s:system result=s:{"ACC_STATE":true,… status=s:ok
+    · domain 1 keys: class=s:radio result=s:{"HAVESIG":false,"… status=s:off
+    · domain 2 keys: class=s:setup result=s:{"AM_LIMITER":10,"… status=s:ok
+    · domain 3 keys: class=s:system result=s:{"ACC_STATE":true,… status=s:ok
+[مؤكَّد] SVC.state — وسيط الحالة SystemStateService
+    الخلاصة: net=0 bt=1 call=0
+    · network=0 btConnected=1 inCall=0
+    · network=0 btConnected=1 inCall=0
+    · network=0 btConnected=1 inCall=0
+[مؤكَّد] SVC.state2 — SystemStateService2: قراءة getters العامة (قراءة فقط)
+    الخلاصة: 5 مفتاح يعيد قيمة غير افتراضية
+    · state2 (cat,type)=bool/int: 1001=1/0 1002=0/0 1003=1/0 1004=0/12 1005=0/0 1006=0/0 1007=1/0 1009=0/0 1010=0/0 1012=0/0 2001=1/0 2002=0/0 2003=0/0 2004=0/0 2005=0/0 3001=0/0 errors=0
+    · state2 (cat,type)=bool/int: 1001=1/0 1002=0/0 1003=1/0 1004=0/12 1005=0/0 1006=0/0 1007=1/0 1009=0/0 1010=0/0 1012=0/0 2001=1/0 2002=0/0 2003=0/0 2004=0/0 2005=0/0 3001=0/0 errors=0
+    · state2 (cat,type)=bool/int: 1001=1/0 1002=0/0 1003=1/0 1004=0/7 1005=0/0 1006=0/0 1007=1/0 1009=0/0 1010=0/0 1012=0/0 2001=1/0 2002=0/0 2003=0/0 2004=0/0 2005=0/0 3001=0/0 errors=0
+[مؤكَّد] SVC.usb — خدمة موسيقى USB: ربط وقراءة
+    الخلاصة: ربط وقراءة ومستمع
+    · isPlaying=0 titleLen=-1 hash=- artistLen=-1 albumLen=-1
+    · isPlaying=0 titleLen=-1 hash=- artistLen=-1 albumLen=-1
+    · isPlaying=0 titleLen=62 hash=17b32d artistLen=8 albumLen=0
+[غير متاح] SVC.video — خدمة الفيديو (متوقع onBind=null)
+    الخلاصة: لا Binder (كما هو متوقع: onBind=null) — استخدم نشاط الفيديو الأصلي
+[غير متاح] SVC.btsvc — ظهور zhbt_service في أي وقت (اتصال/مكالمة/شاشة البلوتوث)
+    الخلاصة: لم تظهر zhbt_service طوال الجلسة (42 دقيقة، بما فيها حالات الاتصال/المكالمة إن أُجريت)
+
+== كتابة قابلة للتراجع ==
+[غير متاح] W.vol — MCU: تغيير الصوت SYS_VOL ثم استرجاعه
+    الخلاصة: ناجح 0 · فاشل 0 · غير موجود 1
+    · SYS_VOL: غير موجود في JSON هذه الوحدة
+    · SYS_VOL: غير موجود في JSON هذه الوحدة
+    · SYS_VOL: غير موجود في JSON هذه الوحدة
+[غير متاح] W.mute — MCU: الكتم SYS_MUTE (نوع القيمة int أم boolean)
+    الخلاصة: ناجح 0 · فاشل 0 · غير موجود 1
+    · SYS_MUTE: غير موجود في JSON هذه الوحدة
+    · SYS_MUTE: غير موجود في JSON هذه الوحدة
+    · SYS_MUTE: غير موجود في JSON هذه الوحدة
+[غير متاح] W.loud — MCU: LOUDNESS (SYS_LOUD)
+    الخلاصة: ناجح 0 · فاشل 0 · غير موجود 1
+    · SYS_LOUD: غير موجود في JSON هذه الوحدة
+    · SYS_LOUD: غير موجود في JSON هذه الوحدة
+    · SYS_LOUD: غير موجود في JSON هذه الوحدة
+[غير متاح] W.beep — MCU: صفارة اللمس SYS_BEEP/SYS_BEEPVOL
+    الخلاصة: ناجح 0 · فاشل 0 · غير موجود 2
+    · SYS_BEEP: غير موجود في JSON هذه الوحدة
+    · SYS_BEEPVOL: غير موجود في JSON هذه الوحدة
+    · SYS_BEEP: غير موجود في JSON هذه الوحدة
+    · SYS_BEEPVOL: غير موجود في JSON هذه الوحدة
+    · SYS_BEEP: غير موجود في JSON هذه الوحدة
+    · SYS_BEEPVOL: غير موجود في JSON هذه الوحدة
+[غير متاح] W.tone — MCU: bass / SYS_MID / treb
+    الخلاصة: ناجح 0 · فاشل 0 · غير موجود 3
+    · bass: غير موجود في JSON هذه الوحدة
+    · SYS_MID: غير موجود في JSON هذه الوحدة
+    · treb: غير موجود في JSON هذه الوحدة
+    · bass: غير موجود في JSON هذه الوحدة
+    · SYS_MID: غير موجود في JSON هذه الوحدة
+    · treb: غير موجود في JSON هذه الوحدة
+    · bass: غير موجود في JSON هذه الوحدة
+    · SYS_MID: غير موجود في JSON هذه الوحدة
+    · treb: غير موجود في JSON هذه الوحدة
+[غير متاح] W.sound — MCU: audiobal / audiofade
+    الخلاصة: ناجح 0 · فاشل 0 · غير موجود 2
+    · audiobal: غير موجود في JSON هذه الوحدة
+    · audiofade: غير موجود في JSON هذه الوحدة
+    · audiobal: غير موجود في JSON هذه الوحدة
+    · audiofade: غير موجود في JSON هذه الوحدة
+    · audiobal: غير موجود في JSON هذه الوحدة
+    · audiofade: غير موجود في JSON هذه الوحدة
+[غير متاح] W.vols — MCU: SYS_GPSVOL / SYS_TTSVOL / SYS_BTVOL
+    الخلاصة: ناجح 0 · فاشل 0 · غير موجود 3
+    · SYS_GPSVOL: غير موجود في JSON هذه الوحدة
+    · SYS_TTSVOL: غير موجود في JSON هذه الوحدة
+    · SYS_BTVOL: غير موجود في JSON هذه الوحدة
+    · SYS_GPSVOL: غير موجود في JSON هذه الوحدة
+    · SYS_TTSVOL: غير موجود في JSON هذه الوحدة
+    · SYS_BTVOL: غير موجود في JSON هذه الوحدة
+    · SYS_GPSVOL: غير موجود في JSON هذه الوحدة
+    · SYS_TTSVOL: غير موجود في JSON هذه الوحدة
+    · SYS_BTVOL: غير موجود في JSON هذه الوحدة
+[مؤكَّد] W.bright — Settings.System screen_brightness (المسار الأصلي)
+    الخلاصة: الكتابة والاسترجاع ناجحان
+    · screen_brightness: أصل=230 كتابة-نفس=true/230 كتابة-جديد(190)=true/190 بعد الاسترجاع=230
+    · screen_brightness: أصل=230 كتابة-نفس=true/230 كتابة-جديد(190)=true/190 بعد الاسترجاع=230
+    · screen_brightness: أصل=230 كتابة-نفس=true/230 كتابة-جديد(190)=true/190 بعد الاسترجاع=230
+[غير متاح] W.navimix — Settings.System navi_mix_value (خفض الموسيقى تحت صوت الملاحة)
+    الخلاصة: navi_mix_value غير موجود
+[مؤكَّد] W.src — Logic: setSourceId / releaseSourceId (الاستحواذ على مصدر الصوت)
+    الخلاصة: Logic قبل setSourceId من تطبيق عادي
+    · قبل: source=3 third=4096 focus=1
+    · بعد setSourceId(15): source=15 third=4096 hasFocus15=true
+    · بعد releaseSourceId(15): source=3 (عاد كما كان)
+    · قبل: source=4099 third=4096 focus=1
+    · بعد setSourceId(15): source=15 third=4096 hasFocus15=true
+    · بعد releaseSourceId(15): source=4099 (عاد كما كان)
+
+== إشارات السيارة ==
+[مؤكَّد] V.gear — ناقل الحركة: P / R / N / D بخطوات معنونة
+    الخلاصة: 4/4 قيمة ثُبّتت بخطوة معنونة (R=10 N=11 D=12 P=9)
+    · R — الخلفي: القيمة 10 (R) ✓
+    · N — الحياد: القيمة 11 (N) ✓
+    · D — القيادة: القيمة 12 (D) ✓
+    · P — الوقوف: القيمة 9 (P) ✓
+[مؤكَّد] V.manual — التعشيق اليدوي (سبورت +/-) وقيمه
+    الخلاصة: M=13، رُصدت 2 تغيّرات من أصل 4 ضغطات (انظر الدليل)
+    · دخول M: القيمة 13
+    · + #1: 13>2  (M → M2)
+    · - #1: 2>1  (M2 → M1)
+[غير متاح] V.bonnet — حساس غطاء المحرك (لم يُختبر سابقاً)
+    الخلاصة: لم يتغيّر أبداً — الحساس غير موصول
+[مؤكَّد] V.trunk — حساس الصندوق وقطبيته
+    الخلاصة: الحساس يعمل؛ الأولى (فتح): افتح الصندوق: Trunk_Lid_Switch_Status 1>0
+    · افتح الصندوق: Trunk_Lid_Switch_Status 1>0
+    · أغلق الصندوق: Trunk_Lid_Switch_Status 0>1
+[مؤكَّد] V.lock — حالة القفل المركزي الثابتة (وليس النبضة)
+    الخلاصة: توجد إشارة ثابتة تتغيّر مع القفل والفتح (انظر الدليل)
+    · قفل: نبضات=[Door_Lock_Output__Status(0>1), Door_Lock_Output__Status(1>0), FLH_Actuator_Switch_Status(1>0), Master_Lock_Switch_Status(0>1), Master_Lock_Switch_Status(1>0)] | تغيّر ثابت بعد 5 ث=[FLH_Actuator_Switch_Status 1→0]
+    · فتح: نبضات=[Door_Lock_Output__Status(0>2), Door_Lock_Output__Status(2>0), FLH_Actuator_Switch_Status(0>1), Master_Lock_Switch_Status(0>1), Master_Lock_Switch_Status(1>0)] | تغيّر ثابت بعد 5 ث=[FLH_Actuator_Switch_Status 0→1]
+[مؤكَّد] V.engine — إشارة «المحرك شغّال» (لم تُحدَّد سابقاً)
+    الخلاصة: 5 إشارة تفصل بين «ON بلا محرك» و«المحرك شغّال» — اختر منها غير الثابتة بحالة الطاقة (راجع الدليل)
+    · can.Anti_theft_status_indication: مطفأ=[1]  شغّال=[0]
+    · can.Daylight_Status: مطفأ=[0]  شغّال=[1]
+    · can.Shifter_Lever_Signals: مطفأ=[12]  شغّال=[9]
+    · can.Start_Stop_Green_LED_Output_Status: مطفأ=[0]  شغّال=[1]
+    · can.Transmission_EOL_Status: مطفأ=[51]  شغّال=[39]
+[مؤكَّد] V.odo — العداد الكلي مقابل عدّاد السيارة
+    الخلاصة: يطابق عدّاد السيارة: العداد الكلي المحسوب من CAN: 35159 كم (35159424 م)
+[مؤكَّد] V.tpms — قراءات الإطارات مقابل شاشة TPMS الأصلية
+    الخلاصة: تطابق الشاشة الأصلية: FL: بانتظار الحساسات (cfg=1 loc=1 err=0 تغيّر=false)
+    · لا عجلة جاهزة بعد — تحتاج القيادة قليلاً
+[لم يُحسم] V.sleep — بقاء التطبيق بعد إطفاء طويل (ACC off)
+    الخلاصة: لا فترة إطفاء طويلة مسجّلة بعد: أطفئ السيارة 10+ دقائق ثم شغّلها وافتح التطبيق
+[لم يُنفَّذ] V.drive — تسجيل سلبي أثناء القيادة (غيار يدوي، أزرار)
+
+== الوسائط ==
+[مؤكَّد] M.usb.cmd — موسيقى USB: play/pause/next/prev فعلياً
+    الخلاصة: 6/6 أوامر انعكست فعلياً على الحالة
+    · pause → isPlaying==0 : true
+    · play → isPlaying==1 : true
+    · playPause#1 → 0 : true
+    · playPause#2 → 1 : true
+    · next → العنوان تغيّر : true
+    · prev → العنوان تغيّر : true (عاد للأصلي)
+[مؤكَّد] M.usb.src — موسيقى USB: setMusicSource (تحويل المصدر)
+    الخلاصة: setMusicSource يحوّل المصدر إلى USB
+    · setMusicSource: source قبل=4099 بعد=1 isPlaying=1
+[مؤكَّد] M.lib — مكتبة الوسائط (audio/id3/scan_state)
+    الخلاصة: المكتبة تُقرأ: 10 ملف صوتي
+    · library rows: audio=0 id3=10 video=0 image=0 txt=0 scan_state=0
+    · library rows: audio=0 id3=10 video=0 image=0 txt=0 scan_state=0
+    · library rows: audio=10 id3=10 video=0 image=0 txt=0 scan_state=1
+[جزئي] M.radio.json — التقاط JSON الراديو والراديو شغّال (مفاتيح التردد)
+    الخلاصة: الراديو ما زال «off» في JSON
+    · domain1: class=radio result={"AF":2,"EON":true,"HAVE… status=off
+[غير متاح] M.radio.tune — ضبط التردد freq (FM=0، AM=3)
+    الخلاصة: لا تردد مقروء
+[غير متاح] M.radio.seek — البحث التالي RADIO_SREACH_R/L (نطاق 4)
+    الخلاصة: لا تردد مقروء
+
+== البلوتوث ==
+[مؤكَّد] BT.state — حالة الاتصال/المصدر/التركيز أثناء تشغيل موسيقى الهاتف
+    الخلاصة: الهاتف مربوط؛ اللقطة في الدليل
+    · أثناء تشغيل موسيقى الهاتف: source=4099 third=4096 focus=1 bt_connected=true key_bt=2 btcall=<unset> brokerBt=1
+    · أثناء تشغيل موسيقى الهاتف: MCU_SOURCE=null SYS_MUTE=null
+[مؤكَّد] BT.ec — استعلام EasyConnected/BT عن الحالة (checkstatus)
+    الخلاصة: 3 رد من EasyConnected/البلوتوث
+    · replies: net.easyconn.bt.connected net.easyconn.mirror.out net.easyconn.link.out
+    · replies: net.easyconn.bt.connected net.easyconn.mirror.out net.easyconn.link.out
+    · replies: net.easyconn.bt.connected net.easyconn.mirror.out net.easyconn.link.out
+[لا يعمل] BT.meta — أي مصدر لعنوان/فنان الأغنية (provider/Settings/EC/بث)
+    الخلاصة: لا مصدر لاسم الأغنية متاح للتطبيق (provider/Settings/بث/EasyConnected كلها صامتة)
+[لا يعمل] BT.ctl.am — تحكم عبر AudioManager.dispatchMediaKeyEvent
+    الخلاصة: AudioManager لا يصل إلى موسيقى البلوتوث
+    · أُرسل PLAY_PAUSE عبر AudioManager.dispatchMediaKeyEvent
+    · المستخدم: لم تتغيّر
+[غير متاح] BT.ctl.mb — تحكم عبر بث MEDIA_BUTTON لمستقبلات البلوتوث
+    الخلاصة: لا مستقبل MEDIA_BUTTON في تطبيق البلوتوث (المسار غير موجود)
+[مؤكَّد] BT.ctl.acq — مصافحة net.easyconn.a2dp.acquire (مسار أزرار المقود)
+    الخلاصة: المصافحة تفعّل تحكم المقود بموسيقى الهاتف
+    · قبل: source=4099 third=4096 focus=1 bt_connected=true key_bt=2 btcall=<unset> brokerBt=1
+    · قبل: MCU_SOURCE=null SYS_MUTE=null
+    · بعد: source=3 third=4096 focus=1 bt_connected=true key_bt=2 btcall=<unset> brokerBt=1
+    · بعد: MCU_SOURCE=null SYS_MUTE=null
+    · المستخدم: أزرار المقود حرّكت موسيقى الهاتف بعد المصافحة
+[جزئي] BT.call — جدول حالات المكالمة (رنين/ردّ/إنهاء)
+    الخلاصة: 2/3 مراحل سُجّلت (جدول القيم في الدليل؛ تُعتمد القيمة الثانية من كل زوج)
+    · رنين: btPhoneState=[0 2 0 2 7 3] sys.btcall=false brokerInCall=0
+    · إنهاء: btPhoneState=[0 2 0 2] sys.btcall=true brokerInCall=1
+[لا يعمل] BT.pb — دفتر الهاتف وسجل المكالمات (إمكانية القراءة)
+    الخلاصة: لم تظهر صفوف جهات اتصال/سجل خلال المهلة (المزوّد يعيد null أو فارغاً)
+[مؤكَّد] BT.life — فصل/إعادة اتصال البلوتوث وأثره على المصدر والكتم
+    الخلاصة: الفصل/الوصل لا يترك الصوت مكتوماً (راجع اللقطات)
+    · قبل الفصل: source=3 third=4096 focus=1 bt_connected=true key_bt=2 btcall=<unset> brokerBt=1
+    · قبل الفصل: MCU_SOURCE=null SYS_MUTE=null
+    · بعد الفصل: source=3 third=4096 focus=1 bt_connected=false key_bt=0 btcall=<unset> brokerBt=0
+    · بعد الفصل: MCU_SOURCE=null SYS_MUTE=null
+    · بعد إعادة الاتصال: source=3 third=4096 focus=1 bt_connected=true key_bt=2 btcall=<unset> brokerBt=1
+    · بعد إعادة الاتصال: MCU_SOURCE=null SYS_MUTE=null
+
+== أزرار المقود ==
+[لا يعمل] K.pass — هل تصل أزرار المقود للتطبيق عبر قنوات سلبية؟ (لكل زر)
+    الخلاصة: الأزرار الحساسة: وصل للتطبيق 0 · عبر حدث الصوت فقط 0 · لم يصل 3 · متخطّى 2
+    · رفع الصوت (+) →  broker.volume=8
+    · خفض الصوت (−) — يعيد المستوى السابق →  broker.volume=7
+    · التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…
+    · السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…
+    · تشغيل/إيقاف مؤقت → تُخطّي
+    · زر ثانوي (إن وُجد: ▲ ▼ OK قائمة) → تُخطّي
+    · رفع الصوت (+) →  broker.volume=10
+    · خفض الصوت (−) — يعيد المستوى السابق →  broker.volume=9
+    · التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…
+    · السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…
+    · تشغيل/إيقاف مؤقت → لا إشارة وصلت للتطبيق
+    · زر ثانوي (إن وُجد: ▲ ▼ OK قائمة) → تُخطّي
+    · MODE / المصدر → لا إشارة وصلت للتطبيق
+    · كتم (MUTE) → لا إشارة وصلت للتطبيق
+    · الأمر الصوتي (VOICE) → تُخطّي
+    · رد (أخضر) → لا إشارة وصلت للتطبيق
+    · إنهاء (أحمر) → تُخطّي
+[مؤكَّد] K.src — وصول الأزرار بعد الاستحواذ على مصدر الصوت (Logic نطاق 2)
+    الخلاصة: Logic domain-2 سلّم 2 ضغطات للتطبيق
+    · التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…
+    · السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…
+    · تشغيل/إيقاف مؤقت → تُخطّي
+    · التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…
+    · السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…
+    · تشغيل/إيقاف مؤقت → تُخطّي
+    · التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…
+    · السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…
+    · تشغيل/إيقاف مؤقت → تُخطّي
+[لا يعمل] K.mscs — وصولها عبر MediaSession/MEDIA_BUTTON القياسي
+    الخلاصة: لم تصل أي ضغطة عبر MediaSession/MEDIA_BUTTON
+    · MediaSession active=false
+    · التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…
+    · السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…
+    · تشغيل/إيقاف مؤقت → تُخطّي
+    · MediaSession active=false
+    · التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…
+    · السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…
+    · تشغيل/إيقاف مؤقت → تُخطّي
+[مؤكَّد] K.mcu — مستمع أزرار MCU (نطاق 4) وتنسيق الـ Parcel
+    الخلاصة: وصلت 3 ضغطات خام (التنسيق في الدليل)
+    · registDataChangedListener(4) -> 1
+    · رفع الصوت (+) → [mcu.hard[d=4 cmd=3 arg=4 raw=00 00 40 00 26 00 00 00 61 00 6E 00 64 00 72 00 6F…]] broker.volume=8
+    · التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…
+    · السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…
+    · unregistDataChangedListener(4) -> 1
+    · registDataChangedListener(4) -> 1
+    · رفع الصوت (+) → [mcu.hard[d=4 cmd=3 arg=4 raw=00 00 40 00 26 00 00 00 61 00 6E 00 64 00 72 00 6F…]] broker.volume=10
+    · التالي › → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=88,act=1)], keyevent[code=88 (KEYCODE_MEDIA_PR…
+    · السابق ‹ → [android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=0)], android.intent.action.MEDIA_BUTTON[android.intent.extra.KEY_EVENT=KeyEvent(code=87,act=1)], keyevent[code=87 (KEYCODE_MEDIA_NE…
+    · unregistDataChangedListener(4) -> 1
+[مؤكَّد] K.after — سلامة الأزرار الأصلية بعد الاختبارات
+    الخلاصة: الأزرار الأصلية سليمة بعد الاختبارات
+
+== أخرى ==
+[مؤكَّد] S.beep — بث الصفارة (data=4608) هل تُسمع؟
+    الخلاصة: بث الصفارة يعمل
+    · أُرسل com.zhonghong.android.key data=4608
+[مؤكَّد] S.screenoff — إطفاء الشاشة close_screen وإيقاظها باللمس
+    الخلاصة: الإطفاء يعمل والإيقاظ باللمس يعمل
+    · أُرسل com.zhonghong.logic.close_screen
+[لم يُحسم] S.lighter — الجهاز المركّب مكان ولاعة السيارة
+    الخلاصة: لم تكتمل اللقطات
+[مؤكَّد] S.overlay — نافذة عائمة TYPE_PHONE
+    الخلاصة: OK
+
+خارج النطاق بقرار المالك أو للسلامة (لا تُختبر): أحزمة المقاعد، المساحات، النوافذ، الوسادة الهوائية، غطاء المحرك أثناء الحركة، أوامر MCU الخطرة (REQ_*, power/reset/update)، تحديث النظام/MCU، المنافذ التسلسلية.
